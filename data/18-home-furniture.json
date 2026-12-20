@@ -1,0 +1,302 @@
+{
+  "id": 18,
+  "title_en": "Home & Furniture",
+  "title_vi": "Nhà cửa & Nội thất",
+  "words": [
+    {
+      "en": "house",
+      "type": "noun",
+      "ipa": "/haʊs/",
+      "vi": "ngôi nhà"
+    },
+    {
+      "en": "home",
+      "type": "noun",
+      "ipa": "/həʊm/",
+      "vi": "nhà (nơi ở, tổ ấm)"
+    },
+    {
+      "en": "apartment",
+      "type": "noun",
+      "ipa": "/əˈpɑːtmənt/",
+      "vi": "căn hộ"
+    },
+    {
+      "en": "room",
+      "type": "noun",
+      "ipa": "/ruːm/",
+      "vi": "phòng"
+    },
+    {
+      "en": "bedroom",
+      "type": "noun",
+      "ipa": "/ˈbedruːm/",
+      "vi": "phòng ngủ"
+    },
+    {
+      "en": "living room",
+      "type": "phrase",
+      "ipa": "/ˈlɪvɪŋ ruːm/",
+      "vi": "phòng khách"
+    },
+    {
+      "en": "kitchen",
+      "type": "noun",
+      "ipa": "/ˈkɪtʃɪn/",
+      "vi": "nhà bếp"
+    },
+    {
+      "en": "bathroom",
+      "type": "noun",
+      "ipa": "/ˈbɑːθruːm/",
+      "vi": "phòng tắm"
+    },
+    {
+      "en": "dining room",
+      "type": "phrase",
+      "ipa": "/ˈdaɪnɪŋ ruːm/",
+      "vi": "phòng ăn"
+    },
+    {
+      "en": "hall",
+      "type": "noun",
+      "ipa": "/hɔːl/",
+      "vi": "hành lang"
+    },
+    {
+      "en": "balcony",
+      "type": "noun",
+      "ipa": "/ˈbælkəni/",
+      "vi": "ban công"
+    },
+    {
+      "en": "garage",
+      "type": "noun",
+      "ipa": "/ˈɡærɑːʒ/",
+      "vi": "nhà để xe"
+    },
+    {
+      "en": "garden",
+      "type": "noun",
+      "ipa": "/ˈɡɑːdn/",
+      "vi": "khu vườn"
+    },
+    {
+      "en": "wall",
+      "type": "noun",
+      "ipa": "/wɔːl/",
+      "vi": "tường"
+    },
+    {
+      "en": "floor",
+      "type": "noun",
+      "ipa": "/flɔː(r)/",
+      "vi": "sàn nhà"
+    },
+    {
+      "en": "ceiling",
+      "type": "noun",
+      "ipa": "/ˈsiːlɪŋ/",
+      "vi": "trần nhà"
+    },
+    {
+      "en": "roof",
+      "type": "noun",
+      "ipa": "/ruːf/",
+      "vi": "mái nhà"
+    },
+    {
+      "en": "window",
+      "type": "noun",
+      "ipa": "/ˈwɪndəʊ/",
+      "vi": "cửa sổ"
+    },
+    {
+      "en": "door",
+      "type": "noun",
+      "ipa": "/dɔː(r)/",
+      "vi": "cửa"
+    },
+    {
+      "en": "stairs",
+      "type": "noun",
+      "ipa": "/steəz/",
+      "vi": "cầu thang"
+    },
+    {
+      "en": "furniture",
+      "type": "noun",
+      "ipa": "/ˈfɜːnɪtʃə(r)/",
+      "vi": "nội thất"
+    },
+    {
+      "en": "bed",
+      "type": "noun",
+      "ipa": "/bed/",
+      "vi": "giường"
+    },
+    {
+      "en": "mattress",
+      "type": "noun",
+      "ipa": "/ˈmætrəs/",
+      "vi": "nệm"
+    },
+    {
+      "en": "pillow",
+      "type": "noun",
+      "ipa": "/ˈpɪləʊ/",
+      "vi": "gối"
+    },
+    {
+      "en": "blanket",
+      "type": "noun",
+      "ipa": "/ˈblæŋkɪt/",
+      "vi": "chăn"
+    },
+    {
+      "en": "sheet",
+      "type": "noun",
+      "ipa": "/ʃiːt/",
+      "vi": "ga trải giường"
+    },
+    {
+      "en": "sofa",
+      "type": "noun",
+      "ipa": "/ˈsəʊfə/",
+      "vi": "ghế sofa"
+    },
+    {
+      "en": "chair",
+      "type": "noun",
+      "ipa": "/tʃeə(r)/",
+      "vi": "ghế"
+    },
+    {
+      "en": "table",
+      "type": "noun",
+      "ipa": "/ˈteɪbl/",
+      "vi": "bàn"
+    },
+    {
+      "en": "desk",
+      "type": "noun",
+      "ipa": "/desk/",
+      "vi": "bàn làm việc"
+    },
+    {
+      "en": "shelf",
+      "type": "noun",
+      "ipa": "/ʃelf/",
+      "vi": "kệ"
+    },
+    {
+      "en": "wardrobe",
+      "type": "noun",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "vi": "tủ quần áo"
+    },
+    {
+      "en": "closet",
+      "type": "noun",
+      "ipa": "/ˈklɒzɪt/",
+      "vi": "tủ (thường âm tường)"
+    },
+    {
+      "en": "drawer",
+      "type": "noun",
+      "ipa": "/drɔː(r)/",
+      "vi": "ngăn kéo"
+    },
+    {
+      "en": "cabinet",
+      "type": "noun",
+      "ipa": "/ˈkæbɪnət/",
+      "vi": "tủ đựng đồ (có cánh)"
+    },
+    {
+      "en": "lamp",
+      "type": "noun",
+      "ipa": "/læmp/",
+      "vi": "đèn bàn"
+    },
+    {
+      "en": "light",
+      "type": "noun",
+      "ipa": "/laɪt/",
+      "vi": "đèn"
+    },
+    {
+      "en": "fan",
+      "type": "noun",
+      "ipa": "/fæn/",
+      "vi": "quạt"
+    },
+    {
+      "en": "air conditioner",
+      "type": "phrase",
+      "ipa": "/ˈeə kəndɪʃənə(r)/",
+      "vi": "máy điều hòa"
+    },
+    {
+      "en": "clock",
+      "type": "noun",
+      "ipa": "/klɒk/",
+      "vi": "đồng hồ"
+    },
+    {
+      "en": "mirror",
+      "type": "noun",
+      "ipa": "/ˈmɪrə(r)/",
+      "vi": "gương"
+    },
+    {
+      "en": "sink",
+      "type": "noun",
+      "ipa": "/sɪŋk/",
+      "vi": "bồn rửa"
+    },
+    {
+      "en": "stove",
+      "type": "noun",
+      "ipa": "/stəʊv/",
+      "vi": "bếp lò"
+    },
+    {
+      "en": "fridge",
+      "type": "noun",
+      "ipa": "/frɪdʒ/",
+      "vi": "tủ lạnh"
+    },
+    {
+      "en": "microwave",
+      "type": "noun",
+      "ipa": "/ˈmaɪkrəweɪv/",
+      "vi": "lò vi sóng"
+    },
+    {
+      "en": "curtain",
+      "type": "noun",
+      "ipa": "/ˈkɜːtn/",
+      "vi": "rèm cửa"
+    },
+    {
+      "en": "carpet",
+      "type": "noun",
+      "ipa": "/ˈkɑːpɪt/",
+      "vi": "thảm trải sàn"
+    },
+    {
+      "en": "vase",
+      "type": "noun",
+      "ipa": "/vɑːz/",
+      "vi": "bình hoa"
+    },
+    {
+      "en": "painting",
+      "type": "noun",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "vi": "bức tranh"
+    }
+  ],
+  "word_count": 49
+}

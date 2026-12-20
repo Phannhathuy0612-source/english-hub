@@ -1,0 +1,144 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title_en": "Family",
+      "title_vi": "Gia đình",
+      "file": "data/01-family.json",
+      "word_count": 49
+    },
+    {
+      "id": 2,
+      "title_en": "School",
+      "title_vi": "Trường học",
+      "file": "data/02-school.json",
+      "word_count": 50
+    },
+    {
+      "id": 3,
+      "title_en": "Work",
+      "title_vi": "Công việc",
+      "file": "data/03-work.json",
+      "word_count": 50
+    },
+    {
+      "id": 4,
+      "title_en": "Jobs",
+      "title_vi": "Nghề nghiệp",
+      "file": "data/04-jobs.json",
+      "word_count": 50
+    },
+    {
+      "id": 5,
+      "title_en": "Food & Drinks",
+      "title_vi": "Đồ ăn & Đồ uống",
+      "file": "data/05-food-drinks.json",
+      "word_count": 51
+    },
+    {
+      "id": 6,
+      "title_en": "Travel",
+      "title_vi": "Du lịch",
+      "file": "data/06-travel.json",
+      "word_count": 50
+    },
+    {
+      "id": 7,
+      "title_en": "Shopping",
+      "title_vi": "Mua sắm",
+      "file": "data/07-shopping.json",
+      "word_count": 50
+    },
+    {
+      "id": 8,
+      "title_en": "Health",
+      "title_vi": "Sức khỏe",
+      "file": "data/08-health.json",
+      "word_count": 48
+    },
+    {
+      "id": 9,
+      "title_en": "Weather",
+      "title_vi": "Thời tiết",
+      "file": "data/09-weather.json",
+      "word_count": 49
+    },
+    {
+      "id": 10,
+      "title_en": "Transportation",
+      "title_vi": "Giao thông",
+      "file": "data/10-transportation.json",
+      "word_count": 49
+    },
+    {
+      "id": 11,
+      "title_en": "Technology",
+      "title_vi": "Công nghệ",
+      "file": "data/11-technology.json",
+      "word_count": 49
+    },
+    {
+      "id": 12,
+      "title_en": "Feelings & Emotions",
+      "title_vi": "Cảm xúc",
+      "file": "data/12-feelings-emotions.json",
+      "word_count": 50
+    },
+    {
+      "id": 13,
+      "title_en": "Daily Activities",
+      "title_vi": "Hoạt động hàng ngày",
+      "file": "data/13-daily-activities.json",
+      "word_count": 49
+    },
+    {
+      "id": 14,
+      "title_en": "Sports",
+      "title_vi": "Thể thao",
+      "file": "data/14-sports.json",
+      "word_count": 50
+    },
+    {
+      "id": 15,
+      "title_en": "Art & Entertainment",
+      "title_vi": "Nghệ thuật & Giải trí",
+      "file": "data/15-art-entertainment.json",
+      "word_count": 49
+    },
+    {
+      "id": 16,
+      "title_en": "Animals",
+      "title_vi": "Động vật",
+      "file": "data/16-animals.json",
+      "word_count": 51
+    },
+    {
+      "id": 17,
+      "title_en": "Environment",
+      "title_vi": "Môi trường",
+      "file": "data/17-environment.json",
+      "word_count": 50
+    },
+    {
+      "id": 18,
+      "title_en": "Home & Furniture",
+      "title_vi": "Nhà cửa & Nội thất",
+      "file": "data/18-home-furniture.json",
+      "word_count": 49
+    },
+    {
+      "id": 19,
+      "title_en": "Colors & Shapes",
+      "title_vi": "Màu sắc & hình dạng",
+      "file": "data/19-colors-shapes.json",
+      "word_count": 49
+    },
+    {
+      "id": 20,
+      "title_en": "Human Body",
+      "title_vi": "Cơ thể người",
+      "file": "data/20-human-body.json",
+      "word_count": 50
+    }
+  ]
+}

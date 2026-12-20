@@ -1,0 +1,308 @@
+{
+  "id": 4,
+  "title_en": "Jobs",
+  "title_vi": "Nghề nghiệp",
+  "words": [
+    {
+      "en": "teacher",
+      "type": "noun",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "vi": "giáo viên"
+    },
+    {
+      "en": "doctor",
+      "type": "noun",
+      "ipa": "/ˈdɒktə(r)/",
+      "vi": "bác sĩ"
+    },
+    {
+      "en": "nurse",
+      "type": "noun",
+      "ipa": "/nɜːs/",
+      "vi": "y tá"
+    },
+    {
+      "en": "engineer",
+      "type": "noun",
+      "ipa": "/ˌendʒɪˈnɪə(r)/",
+      "vi": "kỹ sư"
+    },
+    {
+      "en": "pilot",
+      "type": "noun",
+      "ipa": "/ˈpaɪlət/",
+      "vi": "phi công"
+    },
+    {
+      "en": "police officer",
+      "type": "phrase",
+      "ipa": "/pəˈliːs ˌɒfɪsə(r)/",
+      "vi": "cảnh sát"
+    },
+    {
+      "en": "firefighter",
+      "type": "noun",
+      "ipa": "/ˈfaɪəˌfaɪtə(r)/",
+      "vi": "lính cứu hỏa"
+    },
+    {
+      "en": "lawyer",
+      "type": "noun",
+      "ipa": "/ˈlɔːjə(r)/",
+      "vi": "luật sư"
+    },
+    {
+      "en": "dentist",
+      "type": "noun",
+      "ipa": "/ˈdentɪst/",
+      "vi": "nha sĩ"
+    },
+    {
+      "en": "chef",
+      "type": "noun",
+      "ipa": "/ʃef/",
+      "vi": "đầu bếp"
+    },
+    {
+      "en": "cook",
+      "type": "verb",
+      "ipa": "/kʊk/",
+      "vi": "người nấu ăn"
+    },
+    {
+      "en": "waiter",
+      "type": "noun",
+      "ipa": "/ˈweɪtə(r)/",
+      "vi": "bồi bàn (nam)"
+    },
+    {
+      "en": "waitress",
+      "type": "noun",
+      "ipa": "/ˈweɪtrəs/",
+      "vi": "bồi bàn (nữ)"
+    },
+    {
+      "en": "artist",
+      "type": "noun",
+      "ipa": "/ˈɑːtɪst/",
+      "vi": "họa sĩ, nghệ sĩ"
+    },
+    {
+      "en": "singer",
+      "type": "noun",
+      "ipa": "/ˈsɪŋə(r)/",
+      "vi": "ca sĩ"
+    },
+    {
+      "en": "actor",
+      "type": "noun",
+      "ipa": "/ˈæktə(r)/",
+      "vi": "diễn viên (nam)"
+    },
+    {
+      "en": "actress",
+      "type": "noun",
+      "ipa": "/ˈæktrəs/",
+      "vi": "diễn viên (nữ)"
+    },
+    {
+      "en": "dancer",
+      "type": "noun",
+      "ipa": "/ˈdɑːnsə(r)/",
+      "vi": "vũ công"
+    },
+    {
+      "en": "driver",
+      "type": "noun",
+      "ipa": "/ˈdraɪvə(r)/",
+      "vi": "tài xế"
+    },
+    {
+      "en": "farmer",
+      "type": "noun",
+      "ipa": "/ˈfɑːmə(r)/",
+      "vi": "nông dân"
+    },
+    {
+      "en": "fisherman",
+      "type": "noun",
+      "ipa": "/ˈfɪʃəmən/",
+      "vi": "ngư dân"
+    },
+    {
+      "en": "soldier",
+      "type": "noun",
+      "ipa": "/ˈsəʊldʒə(r)/",
+      "vi": "lính"
+    },
+    {
+      "en": "manager",
+      "type": "noun",
+      "ipa": "/ˈmænɪdʒə(r)/",
+      "vi": "quản lý"
+    },
+    {
+      "en": "receptionist",
+      "type": "noun",
+      "ipa": "/rɪˈsepʃənɪst/",
+      "vi": "lễ tân"
+    },
+    {
+      "en": "accountant",
+      "type": "noun",
+      "ipa": "/əˈkaʊntənt/",
+      "vi": "kế toán"
+    },
+    {
+      "en": "cashier",
+      "type": "noun",
+      "ipa": "/kæˈʃɪə(r)/",
+      "vi": "thu ngân"
+    },
+    {
+      "en": "cleaner",
+      "type": "noun",
+      "ipa": "/ˈkliːnə(r)/",
+      "vi": "nhân viên vệ sinh"
+    },
+    {
+      "en": "janitor",
+      "type": "noun",
+      "ipa": "/ˈdʒænɪtə(r)/",
+      "vi": "bảo vệ, lao công"
+    },
+    {
+      "en": "builder",
+      "type": "noun",
+      "ipa": "/ˈbɪldə(r)/",
+      "vi": "thợ xây"
+    },
+    {
+      "en": "carpenter",
+      "type": "noun",
+      "ipa": "/ˈkɑːpəntə(r)/",
+      "vi": "thợ mộc"
+    },
+    {
+      "en": "mechanic",
+      "type": "noun",
+      "ipa": "/məˈkænɪk/",
+      "vi": "thợ máy"
+    },
+    {
+      "en": "plumber",
+      "type": "noun",
+      "ipa": "/ˈplʌmə(r)/",
+      "vi": "thợ sửa ống nước"
+    },
+    {
+      "en": "scientist",
+      "type": "noun",
+      "ipa": "/ˈsaɪəntɪst/",
+      "vi": "nhà khoa học"
+    },
+    {
+      "en": "researcher",
+      "type": "noun",
+      "ipa": "/rɪˈsɜːtʃə(r)/",
+      "vi": "nhà nghiên cứu"
+    },
+    {
+      "en": "programmer",
+      "type": "noun",
+      "ipa": "/ˈprəʊɡræmə(r)/",
+      "vi": "lập trình viên"
+    },
+    {
+      "en": "designer",
+      "type": "noun",
+      "ipa": "/dɪˈzaɪnə(r)/",
+      "vi": "nhà thiết kế"
+    },
+    {
+      "en": "photographer",
+      "type": "noun",
+      "ipa": "/fəˈtɒɡrəfə(r)/",
+      "vi": "nhiếp ảnh gia"
+    },
+    {
+      "en": "journalist",
+      "type": "noun",
+      "ipa": "/ˈdʒɜːnəlɪst/",
+      "vi": "nhà báo"
+    },
+    {
+      "en": "reporter",
+      "type": "noun",
+      "ipa": "/rɪˈpɔːtə(r)/",
+      "vi": "phóng viên"
+    },
+    {
+      "en": "translator",
+      "type": "noun",
+      "ipa": "/trænsˈleɪtə(r)/",
+      "vi": "phiên dịch viên"
+    },
+    {
+      "en": "tour guide",
+      "type": "phrase",
+      "ipa": "/ˈtʊə ɡaɪd/",
+      "vi": "hướng dẫn viên du lịch"
+    },
+    {
+      "en": "flight attendant",
+      "type": "phrase",
+      "ipa": "/flaɪt əˈtendənt/",
+      "vi": "tiếp viên hàng không"
+    },
+    {
+      "en": "librarian",
+      "type": "noun",
+      "ipa": "/laɪˈbreəriən/",
+      "vi": "thủ thư"
+    },
+    {
+      "en": "student",
+      "type": "noun",
+      "ipa": "/ˈstjuːdnt/",
+      "vi": "học sinh/sinh viên"
+    },
+    {
+      "en": "babysitter",
+      "type": "noun",
+      "ipa": "/ˈbeɪbisɪtə(r)/",
+      "vi": "người giữ trẻ"
+    },
+    {
+      "en": "businessman",
+      "type": "noun",
+      "ipa": "/ˈbɪznəsmən/",
+      "vi": "doanh nhân (nam)"
+    },
+    {
+      "en": "businesswoman",
+      "type": "noun",
+      "ipa": "/ˈbɪznəswʊmən/",
+      "vi": "doanh nhân (nữ)"
+    },
+    {
+      "en": "entrepreneur",
+      "type": "noun",
+      "ipa": "/ˌɒntrəprəˈnɜː(r)/",
+      "vi": "doanh nhân khởi nghiệp"
+    },
+    {
+      "en": "volunteer",
+      "type": "noun",
+      "ipa": "/ˌvɒlənˈtɪə(r)/",
+      "vi": "tình nguyện viên"
+    },
+    {
+      "en": "delivery person",
+      "type": "phrase",
+      "ipa": "/dɪˈlɪvəri ˈpɜːsən/",
+      "vi": "người giao hàng"
+    }
+  ],
+  "word_count": 50
+}

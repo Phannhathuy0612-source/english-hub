@@ -1,0 +1,302 @@
+{
+  "id": 1,
+  "title_en": "Family",
+  "title_vi": "Gia đình",
+  "words": [
+    {
+      "en": "parents",
+      "type": "noun",
+      "ipa": "/ˈpeərənts/",
+      "vi": "cha mẹ"
+    },
+    {
+      "en": "siblings",
+      "type": "noun",
+      "ipa": "/ˈsɪblɪŋz/",
+      "vi": "anh chị em ruột"
+    },
+    {
+      "en": "spouse",
+      "type": "noun",
+      "ipa": "/spaʊs/",
+      "vi": "vợ/chồng"
+    },
+    {
+      "en": "cousin",
+      "type": "noun",
+      "ipa": "/ˈkʌzn/",
+      "vi": "anh/chị/em họ"
+    },
+    {
+      "en": "nephew",
+      "type": "noun",
+      "ipa": "/ˈnefjuː/",
+      "vi": "cháu trai"
+    },
+    {
+      "en": "niece",
+      "type": "noun",
+      "ipa": "/niːs/",
+      "vi": "cháu gái"
+    },
+    {
+      "en": "grandfather",
+      "type": "noun",
+      "ipa": "/ˈɡrænfɑːðə(r)/",
+      "vi": "ông"
+    },
+    {
+      "en": "grandmother",
+      "type": "noun",
+      "ipa": "/ˈɡrænmʌðə(r)/",
+      "vi": "bà"
+    },
+    {
+      "en": "father",
+      "type": "noun",
+      "ipa": "/ˈfɑːðə(r)/",
+      "vi": "bố"
+    },
+    {
+      "en": "mother",
+      "type": "noun",
+      "ipa": "/ˈmʌðə(r)/",
+      "vi": "mẹ"
+    },
+    {
+      "en": "son",
+      "type": "noun",
+      "ipa": "/sʌn/",
+      "vi": "con trai"
+    },
+    {
+      "en": "daughter",
+      "type": "noun",
+      "ipa": "/ˈdɔːtə(r)/",
+      "vi": "con gái"
+    },
+    {
+      "en": "uncle",
+      "type": "noun",
+      "ipa": "/ˈʌŋkl/",
+      "vi": "chú/cậu/bác (nam)"
+    },
+    {
+      "en": "aunt",
+      "type": "noun",
+      "ipa": "/ɑːnt/",
+      "vi": "cô/dì/bác (nữ)"
+    },
+    {
+      "en": "stepfather",
+      "type": "noun",
+      "ipa": "/ˈstepfɑːðə(r)/",
+      "vi": "cha dượng"
+    },
+    {
+      "en": "stepmother",
+      "type": "noun",
+      "ipa": "/ˈstepmʌðə(r)/",
+      "vi": "mẹ kế"
+    },
+    {
+      "en": "half-brother",
+      "type": "noun",
+      "ipa": "/ˈhɑːf ˌbrʌðə(r)/",
+      "vi": "anh/em trai cùng cha hoặc mẹ"
+    },
+    {
+      "en": "half-sister",
+      "type": "noun",
+      "ipa": "/ˈhɑːf ˌsɪstə(r)/",
+      "vi": "chị/em gái cùng cha hoặc mẹ"
+    },
+    {
+      "en": "in-laws",
+      "type": "noun",
+      "ipa": "/ˈɪn lɔːz/",
+      "vi": "gia đình bên vợ/chồng"
+    },
+    {
+      "en": "father-in-law",
+      "type": "noun",
+      "ipa": "/ˈfɑːðər ɪn lɔː/",
+      "vi": "bố vợ / bố chồng"
+    },
+    {
+      "en": "mother-in-law",
+      "type": "noun",
+      "ipa": "/ˈmʌðər ɪn lɔː/",
+      "vi": "mẹ vợ / mẹ chồng"
+    },
+    {
+      "en": "brother-in-law",
+      "type": "noun",
+      "ipa": "/ˈbrʌðər ɪn lɔː/",
+      "vi": "anh/em rể"
+    },
+    {
+      "en": "sister-in-law",
+      "type": "noun",
+      "ipa": "/ˈsɪstər ɪn lɔː/",
+      "vi": "chị/em dâu"
+    },
+    {
+      "en": "twins",
+      "type": "noun",
+      "ipa": "/twɪnz/",
+      "vi": "sinh đôi"
+    },
+    {
+      "en": "only child",
+      "type": "phrase",
+      "ipa": "/ˌəʊnli ˈtʃaɪld/",
+      "vi": "con một"
+    },
+    {
+      "en": "adopted",
+      "type": "adj",
+      "ipa": "/əˈdɒptɪd/",
+      "vi": "nhận nuôi"
+    },
+    {
+      "en": "adoptive parents",
+      "type": "phrase",
+      "ipa": "/əˈdɒptɪv ˈpeərənts/",
+      "vi": "cha mẹ nuôi"
+    },
+    {
+      "en": "biological parents",
+      "type": "phrase",
+      "ipa": "/ˌbaɪəˈlɒdʒɪkl ˈpeərənts/",
+      "vi": "cha mẹ ruột"
+    },
+    {
+      "en": "family reunion",
+      "type": "phrase",
+      "ipa": "/ˈfæməli riˈjuːniən/",
+      "vi": "họp mặt gia đình"
+    },
+    {
+      "en": "household",
+      "type": "noun",
+      "ipa": "/ˈhaʊshəʊld/",
+      "vi": "hộ gia đình"
+    },
+    {
+      "en": "relative",
+      "type": "noun",
+      "ipa": "/ˈrelətɪv/",
+      "vi": "họ hàng"
+    },
+    {
+      "en": "generation",
+      "type": "noun",
+      "ipa": "/ˌdʒenəˈreɪʃn/",
+      "vi": "thế hệ"
+    },
+    {
+      "en": "extended family",
+      "type": "phrase",
+      "ipa": "/ɪkˌstendɪd ˈfæməli/",
+      "vi": "đại gia đình"
+    },
+    {
+      "en": "nuclear family",
+      "type": "phrase",
+      "ipa": "/ˌnjuːkliə ˈfæməli/",
+      "vi": "gia đình hạt nhân (bố mẹ và con)"
+    },
+    {
+      "en": "newborn",
+      "type": "noun",
+      "ipa": "/ˈnjuːbɔːn/",
+      "vi": "trẻ sơ sinh"
+    },
+    {
+      "en": "toddler",
+      "type": "noun",
+      "ipa": "/ˈtɒdlə(r)/",
+      "vi": "trẻ tập đi"
+    },
+    {
+      "en": "single parent",
+      "type": "phrase",
+      "ipa": "/ˌsɪŋɡl ˈpeərənt/",
+      "vi": "cha/mẹ đơn thân"
+    },
+    {
+      "en": "widowed",
+      "type": "adj",
+      "ipa": "/ˈwɪdəʊd/",
+      "vi": "góa"
+    },
+    {
+      "en": "divorced",
+      "type": "adj",
+      "ipa": "/dɪˈvɔːst/",
+      "vi": "đã ly hôn"
+    },
+    {
+      "en": "family-oriented",
+      "type": "adj",
+      "ipa": "/ˈfæməli ɔːriəntɪd/",
+      "vi": "coi trọng gia đình"
+    },
+    {
+      "en": "caring",
+      "type": "adj",
+      "ipa": "/ˈkeərɪŋ/",
+      "vi": "biết quan tâm"
+    },
+    {
+      "en": "strict",
+      "type": "adj",
+      "ipa": "/strɪkt/",
+      "vi": "nghiêm khắc"
+    },
+    {
+      "en": "supportive",
+      "type": "adj",
+      "ipa": "/səˈpɔːtɪv/",
+      "vi": "hay hỗ trợ, ủng hộ"
+    },
+    {
+      "en": "close-knit",
+      "type": "adj",
+      "ipa": "/ˌkləʊsˈnɪt/",
+      "vi": "gắn bó"
+    },
+    {
+      "en": "generation gap",
+      "type": "phrase",
+      "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+      "vi": "khoảng cách thế hệ"
+    },
+    {
+      "en": "chores",
+      "type": "noun",
+      "ipa": "/tʃɔːz/",
+      "vi": "việc nhà"
+    },
+    {
+      "en": "discipline",
+      "type": "noun",
+      "ipa": "/ˈdɪsəplɪn/",
+      "vi": "kỷ luật"
+    },
+    {
+      "en": "upbringing",
+      "type": "noun",
+      "ipa": "/ˈʌpbrɪŋɪŋ/",
+      "vi": "sự nuôi dạy"
+    },
+    {
+      "en": "family values",
+      "type": "phrase",
+      "ipa": "/ˈfæməli ˈvæljuːz/",
+      "vi": "giá trị gia đình"
+    }
+  ],
+  "word_count": 49
+}

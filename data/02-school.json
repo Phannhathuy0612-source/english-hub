@@ -1,0 +1,308 @@
+{
+  "id": 2,
+  "title_en": "School",
+  "title_vi": "Trường học",
+  "words": [
+    {
+      "en": "student",
+      "type": "noun",
+      "ipa": "/ˈstjuːdnt/",
+      "vi": "học sinh"
+    },
+    {
+      "en": "teacher",
+      "type": "noun",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "vi": "giáo viên"
+    },
+    {
+      "en": "classroom",
+      "type": "noun",
+      "ipa": "/ˈklɑːsruːm/",
+      "vi": "lớp học"
+    },
+    {
+      "en": "blackboard",
+      "type": "noun",
+      "ipa": "/ˈblækbɔːd/",
+      "vi": "bảng đen"
+    },
+    {
+      "en": "homework",
+      "type": "noun",
+      "ipa": "/ˈhəʊmwɜːk/",
+      "vi": "bài tập về nhà"
+    },
+    {
+      "en": "exam",
+      "type": "noun",
+      "ipa": "/ɪɡˈzæm/",
+      "vi": "kỳ thi"
+    },
+    {
+      "en": "subject",
+      "type": "noun",
+      "ipa": "/ˈsʌbdʒɪkt/",
+      "vi": "môn học"
+    },
+    {
+      "en": "library",
+      "type": "noun",
+      "ipa": "/ˈlaɪbrəri/",
+      "vi": "thư viện"
+    },
+    {
+      "en": "principal",
+      "type": "noun",
+      "ipa": "/ˈprɪnsəpl/",
+      "vi": "hiệu trưởng"
+    },
+    {
+      "en": "break",
+      "type": "noun",
+      "ipa": "/breɪk/",
+      "vi": "giờ nghỉ, giờ ra chơi"
+    },
+    {
+      "en": "assignment",
+      "type": "noun",
+      "ipa": "/əˈsaɪnmənt/",
+      "vi": "bài tập"
+    },
+    {
+      "en": "notebook",
+      "type": "noun",
+      "ipa": "/ˈnəʊtbʊk/",
+      "vi": "vở ghi"
+    },
+    {
+      "en": "uniform",
+      "type": "noun",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "vi": "đồng phục"
+    },
+    {
+      "en": "lesson",
+      "type": "noun",
+      "ipa": "/ˈlesn/",
+      "vi": "bài học"
+    },
+    {
+      "en": "chalk",
+      "type": "noun",
+      "ipa": "/tʃɔːk/",
+      "vi": "phấn"
+    },
+    {
+      "en": "backpack",
+      "type": "noun",
+      "ipa": "/ˈbækpæk/",
+      "vi": "ba lô"
+    },
+    {
+      "en": "grade",
+      "type": "noun",
+      "ipa": "/ɡreɪd/",
+      "vi": "điểm số"
+    },
+    {
+      "en": "graduate",
+      "type": "verb",
+      "ipa": "/ˈɡrædʒuət/",
+      "vi": "tốt nghiệp"
+    },
+    {
+      "en": "lecture",
+      "type": "noun",
+      "ipa": "/ˈlektʃə(r)/",
+      "vi": "bài giảng"
+    },
+    {
+      "en": "diploma",
+      "type": "noun",
+      "ipa": "/dɪˈpləʊmə/",
+      "vi": "bằng tốt nghiệp"
+    },
+    {
+      "en": "pencil",
+      "type": "noun",
+      "ipa": "/ˈpensl/",
+      "vi": "bút chì"
+    },
+    {
+      "en": "eraser",
+      "type": "noun",
+      "ipa": "/ɪˈreɪzə(r)/",
+      "vi": "cục tẩy"
+    },
+    {
+      "en": "ruler",
+      "type": "noun",
+      "ipa": "/ˈruːlə(r)/",
+      "vi": "thước kẻ"
+    },
+    {
+      "en": "pen",
+      "type": "noun",
+      "ipa": "/pen/",
+      "vi": "bút mực"
+    },
+    {
+      "en": "test",
+      "type": "noun",
+      "ipa": "/test/",
+      "vi": "bài kiểm tra"
+    },
+    {
+      "en": "answer",
+      "type": "noun",
+      "ipa": "/ˈɑːnsə(r)/",
+      "vi": "câu trả lời"
+    },
+    {
+      "en": "question",
+      "type": "noun",
+      "ipa": "/ˈkwestʃən/",
+      "vi": "câu hỏi"
+    },
+    {
+      "en": "chalkboard",
+      "type": "noun",
+      "ipa": "/ˈtʃɔːkbɔːd/",
+      "vi": "bảng viết"
+    },
+    {
+      "en": "schedule",
+      "type": "noun",
+      "ipa": "/ˈʃedjuːl/",
+      "vi": "thời khóa biểu"
+    },
+    {
+      "en": "tuition",
+      "type": "verb",
+      "ipa": "/tjuˈɪʃn/",
+      "vi": "học phí"
+    },
+    {
+      "en": "attendance",
+      "type": "noun",
+      "ipa": "/əˈtendəns/",
+      "vi": "sự có mặt"
+    },
+    {
+      "en": "kindergarten",
+      "type": "noun",
+      "ipa": "/ˈkɪndəɡɑːtn/",
+      "vi": "mẫu giáo"
+    },
+    {
+      "en": "elementary",
+      "type": "noun",
+      "ipa": "/ˌelɪˈmentri/",
+      "vi": "tiểu học"
+    },
+    {
+      "en": "high school",
+      "type": "phrase",
+      "ipa": "/ˈhaɪ skuːl/",
+      "vi": "trung học"
+    },
+    {
+      "en": "university",
+      "type": "noun",
+      "ipa": "/ˌjuːnɪˈvɜːsəti/",
+      "vi": "đại học"
+    },
+    {
+      "en": "notepad",
+      "type": "noun",
+      "ipa": "/ˈnəʊtpæd/",
+      "vi": "sổ tay"
+    },
+    {
+      "en": "marker",
+      "type": "noun",
+      "ipa": "/ˈmɑːkə(r)/",
+      "vi": "bút lông"
+    },
+    {
+      "en": "whiteboard",
+      "type": "noun",
+      "ipa": "/ˈwaɪtbɔːd/",
+      "vi": "bảng trắng"
+    },
+    {
+      "en": "lecture hall",
+      "type": "phrase",
+      "ipa": "/ˈlektʃə hɔːl/",
+      "vi": "giảng đường"
+    },
+    {
+      "en": "schoolyard",
+      "type": "noun",
+      "ipa": "/ˈskuːljɑːd/",
+      "vi": "sân trường"
+    },
+    {
+      "en": "term",
+      "type": "verb",
+      "ipa": "/tɜːm/",
+      "vi": "học kỳ"
+    },
+    {
+      "en": "semester",
+      "type": "verb",
+      "ipa": "/sɪˈmestə(r)/",
+      "vi": "học kỳ (Mỹ)"
+    },
+    {
+      "en": "curriculum",
+      "type": "noun",
+      "ipa": "/kəˈrɪkjələm/",
+      "vi": "chương trình học"
+    },
+    {
+      "en": "examiner",
+      "type": "noun",
+      "ipa": "/ɪɡˈzæmɪnə(r)/",
+      "vi": "giám khảo"
+    },
+    {
+      "en": "cheat",
+      "type": "noun",
+      "ipa": "/tʃiːt/",
+      "vi": "gian lận"
+    },
+    {
+      "en": "revise",
+      "type": "verb",
+      "ipa": "/rɪˈvaɪz/",
+      "vi": "ôn tập"
+    },
+    {
+      "en": "graduate (n)",
+      "type": "phrase",
+      "ipa": "/ˈɡrædʒuət/",
+      "vi": "người tốt nghiệp"
+    },
+    {
+      "en": "clipboard",
+      "type": "noun",
+      "ipa": "/ˈklɪpbɔːd/",
+      "vi": "bìa kẹp giấy"
+    },
+    {
+      "en": "whiteout",
+      "type": "noun",
+      "ipa": "/ˈwaɪtaʊt/",
+      "vi": "bút xóa"
+    },
+    {
+      "en": "classmate",
+      "type": "verb",
+      "ipa": "/ˈklɑːsmeɪt/",
+      "vi": "bạn cùng lớp"
+    }
+  ],
+  "word_count": 50
+}

@@ -1,0 +1,302 @@
+{
+  "id": 9,
+  "title_en": "Weather",
+  "title_vi": "Thời tiết",
+  "words": [
+    {
+      "en": "weather",
+      "type": "noun",
+      "ipa": "/ˈweðə(r)/",
+      "vi": "thời tiết"
+    },
+    {
+      "en": "sunny",
+      "type": "noun",
+      "ipa": "/ˈsʌni/",
+      "vi": "nắng"
+    },
+    {
+      "en": "rainy",
+      "type": "adj",
+      "ipa": "/ˈreɪni/",
+      "vi": "mưa"
+    },
+    {
+      "en": "cloudy",
+      "type": "adj",
+      "ipa": "/ˈklaʊdi/",
+      "vi": "nhiều mây"
+    },
+    {
+      "en": "windy",
+      "type": "adj",
+      "ipa": "/ˈwɪndi/",
+      "vi": "nhiều gió"
+    },
+    {
+      "en": "foggy",
+      "type": "adj",
+      "ipa": "/ˈfɒɡi/",
+      "vi": "sương mù"
+    },
+    {
+      "en": "snowy",
+      "type": "adj",
+      "ipa": "/ˈsnəʊi/",
+      "vi": "có tuyết"
+    },
+    {
+      "en": "stormy",
+      "type": "adj",
+      "ipa": "/ˈstɔːmi/",
+      "vi": "có bão"
+    },
+    {
+      "en": "hot",
+      "type": "adj",
+      "ipa": "/hɒt/",
+      "vi": "nóng"
+    },
+    {
+      "en": "cold",
+      "type": "adj",
+      "ipa": "/kəʊld/",
+      "vi": "lạnh"
+    },
+    {
+      "en": "warm",
+      "type": "adj",
+      "ipa": "/wɔːm/",
+      "vi": "ấm áp"
+    },
+    {
+      "en": "cool",
+      "type": "adj",
+      "ipa": "/kuːl/",
+      "vi": "mát"
+    },
+    {
+      "en": "freezing",
+      "type": "adj",
+      "ipa": "/ˈfriːzɪŋ/",
+      "vi": "rét buốt"
+    },
+    {
+      "en": "chilly",
+      "type": "adv",
+      "ipa": "/ˈtʃɪli/",
+      "vi": "se lạnh"
+    },
+    {
+      "en": "drizzle",
+      "type": "noun",
+      "ipa": "/ˈdrɪzl/",
+      "vi": "mưa phùn"
+    },
+    {
+      "en": "shower",
+      "type": "noun",
+      "ipa": "/ˈʃaʊə(r)/",
+      "vi": "mưa rào"
+    },
+    {
+      "en": "thunder",
+      "type": "noun",
+      "ipa": "/ˈθʌndə(r)/",
+      "vi": "sấm"
+    },
+    {
+      "en": "lightning",
+      "type": "noun",
+      "ipa": "/ˈlaɪtnɪŋ/",
+      "vi": "chớp"
+    },
+    {
+      "en": "storm",
+      "type": "noun",
+      "ipa": "/stɔːm/",
+      "vi": "cơn bão"
+    },
+    {
+      "en": "hurricane",
+      "type": "noun",
+      "ipa": "/ˈhʌrɪkən/",
+      "vi": "bão lớn (xoáy)"
+    },
+    {
+      "en": "temperature",
+      "type": "noun",
+      "ipa": "/ˈtemprətʃə(r)/",
+      "vi": "nhiệt độ"
+    },
+    {
+      "en": "degree",
+      "type": "noun",
+      "ipa": "/dɪˈɡriː/",
+      "vi": "độ (C/F)"
+    },
+    {
+      "en": "forecast",
+      "type": "noun",
+      "ipa": "/ˈfɔːkɑːst/",
+      "vi": "dự báo thời tiết"
+    },
+    {
+      "en": "humidity",
+      "type": "noun",
+      "ipa": "/hjuːˈmɪdəti/",
+      "vi": "độ ẩm"
+    },
+    {
+      "en": "dry",
+      "type": "adj",
+      "ipa": "/draɪ/",
+      "vi": "khô"
+    },
+    {
+      "en": "wet",
+      "type": "noun",
+      "ipa": "/wet/",
+      "vi": "ẩm ướt"
+    },
+    {
+      "en": "climate",
+      "type": "noun",
+      "ipa": "/ˈklaɪmət/",
+      "vi": "khí hậu"
+    },
+    {
+      "en": "drought",
+      "type": "noun",
+      "ipa": "/draʊt/",
+      "vi": "hạn hán"
+    },
+    {
+      "en": "flood",
+      "type": "noun",
+      "ipa": "/flʌd/",
+      "vi": "lũ lụt"
+    },
+    {
+      "en": "season",
+      "type": "noun",
+      "ipa": "/ˈsiːzn/",
+      "vi": "mùa"
+    },
+    {
+      "en": "spring",
+      "type": "noun",
+      "ipa": "/sprɪŋ/",
+      "vi": "mùa xuân"
+    },
+    {
+      "en": "summer",
+      "type": "noun",
+      "ipa": "/ˈsʌmə(r)/",
+      "vi": "mùa hè"
+    },
+    {
+      "en": "autumn",
+      "type": "noun",
+      "ipa": "/ˈɔːtəm/",
+      "vi": "mùa thu"
+    },
+    {
+      "en": "fall",
+      "type": "noun",
+      "ipa": "/fɔːl/",
+      "vi": "mùa thu (Mỹ)"
+    },
+    {
+      "en": "winter",
+      "type": "noun",
+      "ipa": "/ˈwɪntə(r)/",
+      "vi": "mùa đông"
+    },
+    {
+      "en": "rainbow",
+      "type": "noun",
+      "ipa": "/ˈreɪnbəʊ/",
+      "vi": "cầu vồng"
+    },
+    {
+      "en": "sun",
+      "type": "noun",
+      "ipa": "/sʌn/",
+      "vi": "mặt trời"
+    },
+    {
+      "en": "moon",
+      "type": "noun",
+      "ipa": "/muːn/",
+      "vi": "mặt trăng"
+    },
+    {
+      "en": "sky",
+      "type": "noun",
+      "ipa": "/skaɪ/",
+      "vi": "bầu trời"
+    },
+    {
+      "en": "air",
+      "type": "noun",
+      "ipa": "/eə(r)/",
+      "vi": "không khí"
+    },
+    {
+      "en": "breeze",
+      "type": "noun",
+      "ipa": "/briːz/",
+      "vi": "gió nhẹ"
+    },
+    {
+      "en": "heat",
+      "type": "noun",
+      "ipa": "/hiːt/",
+      "vi": "sức nóng"
+    },
+    {
+      "en": "hail",
+      "type": "noun",
+      "ipa": "/heɪl/",
+      "vi": "mưa đá"
+    },
+    {
+      "en": "snow",
+      "type": "noun",
+      "ipa": "/snəʊ/",
+      "vi": "tuyết"
+    },
+    {
+      "en": "ice",
+      "type": "noun",
+      "ipa": "/aɪs/",
+      "vi": "băng"
+    },
+    {
+      "en": "fog",
+      "type": "noun",
+      "ipa": "/fɒɡ/",
+      "vi": "sương mù"
+    },
+    {
+      "en": "sunrise",
+      "type": "verb",
+      "ipa": "/ˈsʌnraɪz/",
+      "vi": "bình minh"
+    },
+    {
+      "en": "sunset",
+      "type": "noun",
+      "ipa": "/ˈsʌnset/",
+      "vi": "hoàng hôn"
+    },
+    {
+      "en": "umbrella",
+      "type": "noun",
+      "ipa": "/ʌmˈbrelə/",
+      "vi": "ô"
+    }
+  ],
+  "word_count": 49
+}

@@ -1,0 +1,308 @@
+{
+  "id": 20,
+  "title_en": "Human Body",
+  "title_vi": "Cơ thể người",
+  "words": [
+    {
+      "en": "body",
+      "type": "noun",
+      "ipa": "/ˈbɒdi/",
+      "vi": "cơ thể"
+    },
+    {
+      "en": "head",
+      "type": "noun",
+      "ipa": "/hed/",
+      "vi": "đầu"
+    },
+    {
+      "en": "face",
+      "type": "noun",
+      "ipa": "/feɪs/",
+      "vi": "khuôn mặt"
+    },
+    {
+      "en": "hair",
+      "type": "noun",
+      "ipa": "/heə(r)/",
+      "vi": "tóc"
+    },
+    {
+      "en": "eye",
+      "type": "noun",
+      "ipa": "/aɪ/",
+      "vi": "mắt"
+    },
+    {
+      "en": "ear",
+      "type": "noun",
+      "ipa": "/ɪə(r)/",
+      "vi": "tai"
+    },
+    {
+      "en": "nose",
+      "type": "noun",
+      "ipa": "/nəʊz/",
+      "vi": "mũi"
+    },
+    {
+      "en": "mouth",
+      "type": "noun",
+      "ipa": "/maʊθ/",
+      "vi": "miệng"
+    },
+    {
+      "en": "teeth",
+      "type": "noun",
+      "ipa": "/tiːθ/",
+      "vi": "răng"
+    },
+    {
+      "en": "tongue",
+      "type": "noun",
+      "ipa": "/tʌŋ/",
+      "vi": "lưỡi"
+    },
+    {
+      "en": "neck",
+      "type": "noun",
+      "ipa": "/nek/",
+      "vi": "cổ"
+    },
+    {
+      "en": "shoulder",
+      "type": "noun",
+      "ipa": "/ˈʃəʊldə(r)/",
+      "vi": "vai"
+    },
+    {
+      "en": "arm",
+      "type": "noun",
+      "ipa": "/ɑːm/",
+      "vi": "cánh tay"
+    },
+    {
+      "en": "elbow",
+      "type": "noun",
+      "ipa": "/ˈelbəʊ/",
+      "vi": "khuỷu tay"
+    },
+    {
+      "en": "hand",
+      "type": "noun",
+      "ipa": "/hænd/",
+      "vi": "bàn tay"
+    },
+    {
+      "en": "finger",
+      "type": "noun",
+      "ipa": "/ˈfɪŋɡə(r)/",
+      "vi": "ngón tay"
+    },
+    {
+      "en": "thumb",
+      "type": "noun",
+      "ipa": "/θʌm/",
+      "vi": "ngón cái"
+    },
+    {
+      "en": "nail",
+      "type": "noun",
+      "ipa": "/neɪl/",
+      "vi": "móng tay"
+    },
+    {
+      "en": "chest",
+      "type": "noun",
+      "ipa": "/tʃest/",
+      "vi": "ngực"
+    },
+    {
+      "en": "back",
+      "type": "noun",
+      "ipa": "/bæk/",
+      "vi": "lưng"
+    },
+    {
+      "en": "waist",
+      "type": "noun",
+      "ipa": "/weɪst/",
+      "vi": "eo"
+    },
+    {
+      "en": "stomach",
+      "type": "noun",
+      "ipa": "/ˈstʌmək/",
+      "vi": "bụng"
+    },
+    {
+      "en": "belly",
+      "type": "adv",
+      "ipa": "/ˈbeli/",
+      "vi": "bụng (thân mật)"
+    },
+    {
+      "en": "hip",
+      "type": "noun",
+      "ipa": "/hɪp/",
+      "vi": "hông"
+    },
+    {
+      "en": "leg",
+      "type": "noun",
+      "ipa": "/leɡ/",
+      "vi": "chân"
+    },
+    {
+      "en": "thigh",
+      "type": "noun",
+      "ipa": "/θaɪ/",
+      "vi": "đùi"
+    },
+    {
+      "en": "knee",
+      "type": "noun",
+      "ipa": "/niː/",
+      "vi": "đầu gối"
+    },
+    {
+      "en": "calf",
+      "type": "noun",
+      "ipa": "/kɑːf/",
+      "vi": "bắp chân"
+    },
+    {
+      "en": "foot",
+      "type": "noun",
+      "ipa": "/fʊt/",
+      "vi": "bàn chân (số ít)"
+    },
+    {
+      "en": "feet",
+      "type": "noun",
+      "ipa": "/fiːt/",
+      "vi": "bàn chân (số nhiều)"
+    },
+    {
+      "en": "toe",
+      "type": "noun",
+      "ipa": "/təʊ/",
+      "vi": "ngón chân"
+    },
+    {
+      "en": "skin",
+      "type": "noun",
+      "ipa": "/skɪn/",
+      "vi": "da"
+    },
+    {
+      "en": "bone",
+      "type": "noun",
+      "ipa": "/bəʊn/",
+      "vi": "xương"
+    },
+    {
+      "en": "muscle",
+      "type": "noun",
+      "ipa": "/ˈmʌsl/",
+      "vi": "cơ bắp"
+    },
+    {
+      "en": "heart",
+      "type": "noun",
+      "ipa": "/hɑːt/",
+      "vi": "tim"
+    },
+    {
+      "en": "brain",
+      "type": "noun",
+      "ipa": "/breɪn/",
+      "vi": "não"
+    },
+    {
+      "en": "lungs",
+      "type": "noun",
+      "ipa": "/lʌŋz/",
+      "vi": "phổi"
+    },
+    {
+      "en": "liver",
+      "type": "noun",
+      "ipa": "/ˈlɪvə(r)/",
+      "vi": "gan"
+    },
+    {
+      "en": "kidney",
+      "type": "noun",
+      "ipa": "/ˈkɪdni/",
+      "vi": "thận"
+    },
+    {
+      "en": "vein",
+      "type": "noun",
+      "ipa": "/veɪn/",
+      "vi": "tĩnh mạch"
+    },
+    {
+      "en": "blood",
+      "type": "noun",
+      "ipa": "/blʌd/",
+      "vi": "máu"
+    },
+    {
+      "en": "eyebrow",
+      "type": "noun",
+      "ipa": "/ˈaɪbraʊ/",
+      "vi": "lông mày"
+    },
+    {
+      "en": "eyelash",
+      "type": "noun",
+      "ipa": "/ˈaɪlæʃ/",
+      "vi": "lông mi"
+    },
+    {
+      "en": "cheek",
+      "type": "noun",
+      "ipa": "/tʃiːk/",
+      "vi": "má"
+    },
+    {
+      "en": "chin",
+      "type": "noun",
+      "ipa": "/tʃɪn/",
+      "vi": "cằm"
+    },
+    {
+      "en": "forehead",
+      "type": "noun",
+      "ipa": "/ˈfɒrɪd/ hoặc /ˈfɔːhed/",
+      "vi": "trán"
+    },
+    {
+      "en": "jaw",
+      "type": "noun",
+      "ipa": "/dʒɔː/",
+      "vi": "hàm"
+    },
+    {
+      "en": "palm",
+      "type": "noun",
+      "ipa": "/pɑːm/",
+      "vi": "lòng bàn tay"
+    },
+    {
+      "en": "heel",
+      "type": "noun",
+      "ipa": "/hiːl/",
+      "vi": "gót chân"
+    },
+    {
+      "en": "spine",
+      "type": "noun",
+      "ipa": "/spaɪn/",
+      "vi": "xương sống"
+    }
+  ],
+  "word_count": 50
+}

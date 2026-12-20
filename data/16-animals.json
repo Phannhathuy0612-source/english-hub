@@ -1,0 +1,314 @@
+{
+  "id": 16,
+  "title_en": "Animals",
+  "title_vi": "Động vật",
+  "words": [
+    {
+      "en": "animal",
+      "type": "noun",
+      "ipa": "/ˈænɪml/",
+      "vi": "động vật"
+    },
+    {
+      "en": "pet",
+      "type": "noun",
+      "ipa": "/pet/",
+      "vi": "thú cưng"
+    },
+    {
+      "en": "dog",
+      "type": "noun",
+      "ipa": "/dɒɡ/",
+      "vi": "chó"
+    },
+    {
+      "en": "cat",
+      "type": "noun",
+      "ipa": "/kæt/",
+      "vi": "mèo"
+    },
+    {
+      "en": "bird",
+      "type": "noun",
+      "ipa": "/bɜːd/",
+      "vi": "chim"
+    },
+    {
+      "en": "fish",
+      "type": "noun",
+      "ipa": "/fɪʃ/",
+      "vi": "cá"
+    },
+    {
+      "en": "rabbit",
+      "type": "noun",
+      "ipa": "/ˈræbɪt/",
+      "vi": "thỏ"
+    },
+    {
+      "en": "hamster",
+      "type": "noun",
+      "ipa": "/ˈhæmstə(r)/",
+      "vi": "chuột hamster"
+    },
+    {
+      "en": "turtle",
+      "type": "noun",
+      "ipa": "/ˈtɜːtl/",
+      "vi": "rùa"
+    },
+    {
+      "en": "snake",
+      "type": "noun",
+      "ipa": "/sneɪk/",
+      "vi": "rắn"
+    },
+    {
+      "en": "elephant",
+      "type": "noun",
+      "ipa": "/ˈelɪfənt/",
+      "vi": "voi"
+    },
+    {
+      "en": "tiger",
+      "type": "noun",
+      "ipa": "/ˈtaɪɡə(r)/",
+      "vi": "hổ"
+    },
+    {
+      "en": "lion",
+      "type": "noun",
+      "ipa": "/ˈlaɪən/",
+      "vi": "sư tử"
+    },
+    {
+      "en": "bear",
+      "type": "noun",
+      "ipa": "/beə(r)/",
+      "vi": "gấu"
+    },
+    {
+      "en": "monkey",
+      "type": "noun",
+      "ipa": "/ˈmʌŋki/",
+      "vi": "khỉ"
+    },
+    {
+      "en": "giraffe",
+      "type": "noun",
+      "ipa": "/dʒəˈrɑːf/",
+      "vi": "hươu cao cổ"
+    },
+    {
+      "en": "zebra",
+      "type": "noun",
+      "ipa": "/ˈziːbrə/",
+      "vi": "ngựa vằn"
+    },
+    {
+      "en": "kangaroo",
+      "type": "noun",
+      "ipa": "/ˌkæŋɡəˈruː/",
+      "vi": "chuột túi"
+    },
+    {
+      "en": "cow",
+      "type": "noun",
+      "ipa": "/kaʊ/",
+      "vi": "bò cái"
+    },
+    {
+      "en": "bull",
+      "type": "noun",
+      "ipa": "/bʊl/",
+      "vi": "bò đực"
+    },
+    {
+      "en": "horse",
+      "type": "noun",
+      "ipa": "/hɔːs/",
+      "vi": "ngựa"
+    },
+    {
+      "en": "goat",
+      "type": "noun",
+      "ipa": "/ɡəʊt/",
+      "vi": "dê"
+    },
+    {
+      "en": "pig",
+      "type": "noun",
+      "ipa": "/pɪɡ/",
+      "vi": "heo"
+    },
+    {
+      "en": "sheep",
+      "type": "noun",
+      "ipa": "/ʃiːp/",
+      "vi": "cừu"
+    },
+    {
+      "en": "chicken",
+      "type": "noun",
+      "ipa": "/ˈtʃɪkɪn/",
+      "vi": "gà"
+    },
+    {
+      "en": "duck",
+      "type": "noun",
+      "ipa": "/dʌk/",
+      "vi": "vịt"
+    },
+    {
+      "en": "goose",
+      "type": "noun",
+      "ipa": "/ɡuːs/",
+      "vi": "ngỗng"
+    },
+    {
+      "en": "rooster",
+      "type": "noun",
+      "ipa": "/ˈruːstə(r)/",
+      "vi": "gà trống"
+    },
+    {
+      "en": "insect",
+      "type": "noun",
+      "ipa": "/ˈɪnsekt/",
+      "vi": "côn trùng"
+    },
+    {
+      "en": "bee",
+      "type": "noun",
+      "ipa": "/biː/",
+      "vi": "ong"
+    },
+    {
+      "en": "ant",
+      "type": "noun",
+      "ipa": "/ænt/",
+      "vi": "kiến"
+    },
+    {
+      "en": "butterfly",
+      "type": "adv",
+      "ipa": "/ˈbʌtəflaɪ/",
+      "vi": "bướm"
+    },
+    {
+      "en": "spider",
+      "type": "noun",
+      "ipa": "/ˈspaɪdə(r)/",
+      "vi": "nhện"
+    },
+    {
+      "en": "fly (n)",
+      "type": "phrase",
+      "ipa": "/flaɪ/",
+      "vi": "ruồi"
+    },
+    {
+      "en": "mosquito",
+      "type": "noun",
+      "ipa": "/məˈskiːtəʊ/",
+      "vi": "muỗi"
+    },
+    {
+      "en": "frog",
+      "type": "noun",
+      "ipa": "/frɒɡ/",
+      "vi": "ếch"
+    },
+    {
+      "en": "crocodile",
+      "type": "noun",
+      "ipa": "/ˈkrɒkədaɪl/",
+      "vi": "cá sấu"
+    },
+    {
+      "en": "crab",
+      "type": "noun",
+      "ipa": "/kræb/",
+      "vi": "cua"
+    },
+    {
+      "en": "octopus",
+      "type": "noun",
+      "ipa": "/ˈɒktəpəs/",
+      "vi": "bạch tuộc"
+    },
+    {
+      "en": "whale",
+      "type": "noun",
+      "ipa": "/weɪl/",
+      "vi": "cá voi"
+    },
+    {
+      "en": "dolphin",
+      "type": "noun",
+      "ipa": "/ˈdɒlfɪn/",
+      "vi": "cá heo"
+    },
+    {
+      "en": "shark",
+      "type": "noun",
+      "ipa": "/ʃɑːk/",
+      "vi": "cá mập"
+    },
+    {
+      "en": "penguin",
+      "type": "noun",
+      "ipa": "/ˈpeŋɡwɪn/",
+      "vi": "chim cánh cụt"
+    },
+    {
+      "en": "owl",
+      "type": "noun",
+      "ipa": "/aʊl/",
+      "vi": "cú"
+    },
+    {
+      "en": "bat",
+      "type": "noun",
+      "ipa": "/bæt/",
+      "vi": "dơi"
+    },
+    {
+      "en": "camel",
+      "type": "noun",
+      "ipa": "/ˈkæml/",
+      "vi": "lạc đà"
+    },
+    {
+      "en": "wolf",
+      "type": "noun",
+      "ipa": "/wʊlf/",
+      "vi": "sói"
+    },
+    {
+      "en": "fox",
+      "type": "noun",
+      "ipa": "/fɒks/",
+      "vi": "cáo"
+    },
+    {
+      "en": "deer",
+      "type": "noun",
+      "ipa": "/dɪə(r)/",
+      "vi": "nai, hươu"
+    },
+    {
+      "en": "paw",
+      "type": "noun",
+      "ipa": "/pɔː/",
+      "vi": "chân (động vật)"
+    },
+    {
+      "en": "tail",
+      "type": "noun",
+      "ipa": "/teɪl/",
+      "vi": "đuôi"
+    }
+  ],
+  "word_count": 51
+}

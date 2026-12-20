@@ -1,0 +1,296 @@
+{
+  "id": 8,
+  "title_en": "Health",
+  "title_vi": "Sức khỏe",
+  "words": [
+    {
+      "en": "health",
+      "type": "noun",
+      "ipa": "/helθ/",
+      "vi": "sức khỏe"
+    },
+    {
+      "en": "healthy",
+      "type": "adj",
+      "ipa": "/ˈhelθi/",
+      "vi": "khỏe mạnh"
+    },
+    {
+      "en": "sick",
+      "type": "adj",
+      "ipa": "/sɪk/",
+      "vi": "bị ốm"
+    },
+    {
+      "en": "ill",
+      "type": "adj",
+      "ipa": "/ɪl/",
+      "vi": "bị bệnh"
+    },
+    {
+      "en": "patient",
+      "type": "noun",
+      "ipa": "/ˈpeɪʃnt/",
+      "vi": "bệnh nhân"
+    },
+    {
+      "en": "doctor",
+      "type": "noun",
+      "ipa": "/ˈdɒktə(r)/",
+      "vi": "bác sĩ"
+    },
+    {
+      "en": "nurse",
+      "type": "noun",
+      "ipa": "/nɜːs/",
+      "vi": "y tá"
+    },
+    {
+      "en": "hospital",
+      "type": "noun",
+      "ipa": "/ˈhɒspɪtl/",
+      "vi": "bệnh viện"
+    },
+    {
+      "en": "clinic",
+      "type": "adj",
+      "ipa": "/ˈklɪnɪk/",
+      "vi": "phòng khám"
+    },
+    {
+      "en": "pharmacy",
+      "type": "noun",
+      "ipa": "/ˈfɑːməsi/",
+      "vi": "nhà thuốc"
+    },
+    {
+      "en": "medicine",
+      "type": "noun",
+      "ipa": "/ˈmedsn/",
+      "vi": "thuốc"
+    },
+    {
+      "en": "pill",
+      "type": "noun",
+      "ipa": "/pɪl/",
+      "vi": "viên thuốc"
+    },
+    {
+      "en": "tablet",
+      "type": "noun",
+      "ipa": "/ˈtæblət/",
+      "vi": "thuốc viên"
+    },
+    {
+      "en": "prescription",
+      "type": "noun",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "vi": "đơn thuốc"
+    },
+    {
+      "en": "fever",
+      "type": "noun",
+      "ipa": "/ˈfiːvə(r)/",
+      "vi": "sốt"
+    },
+    {
+      "en": "headache",
+      "type": "noun",
+      "ipa": "/ˈhedeɪk/",
+      "vi": "đau đầu"
+    },
+    {
+      "en": "stomachache",
+      "type": "noun",
+      "ipa": "/ˈstʌməkeɪk/",
+      "vi": "đau bụng"
+    },
+    {
+      "en": "sore throat",
+      "type": "phrase",
+      "ipa": "/ˌsɔː ˈθrəʊt/",
+      "vi": "đau họng"
+    },
+    {
+      "en": "cough",
+      "type": "noun",
+      "ipa": "/kɒf/",
+      "vi": "ho"
+    },
+    {
+      "en": "cold",
+      "type": "adj",
+      "ipa": "/kəʊld/",
+      "vi": "cảm lạnh"
+    },
+    {
+      "en": "flu",
+      "type": "noun",
+      "ipa": "/fluː/",
+      "vi": "cúm"
+    },
+    {
+      "en": "pain",
+      "type": "noun",
+      "ipa": "/peɪn/",
+      "vi": "cơn đau"
+    },
+    {
+      "en": "symptom",
+      "type": "noun",
+      "ipa": "/ˈsɪmptəm/",
+      "vi": "triệu chứng"
+    },
+    {
+      "en": "infection",
+      "type": "noun",
+      "ipa": "/ɪnˈfekʃn/",
+      "vi": "nhiễm trùng"
+    },
+    {
+      "en": "virus",
+      "type": "noun",
+      "ipa": "/ˈvaɪrəs/",
+      "vi": "vi-rút"
+    },
+    {
+      "en": "wound",
+      "type": "noun",
+      "ipa": "/wuːnd/",
+      "vi": "vết thương"
+    },
+    {
+      "en": "cut",
+      "type": "verb",
+      "ipa": "/kʌt/",
+      "vi": "vết cắt"
+    },
+    {
+      "en": "injury",
+      "type": "noun",
+      "ipa": "/ˈɪndʒəri/",
+      "vi": "chấn thương"
+    },
+    {
+      "en": "heal",
+      "type": "verb",
+      "ipa": "/hiːl/",
+      "vi": "lành lại, hồi phục"
+    },
+    {
+      "en": "recover",
+      "type": "noun",
+      "ipa": "/rɪˈkʌvə(r)/",
+      "vi": "hồi phục"
+    },
+    {
+      "en": "rest",
+      "type": "noun",
+      "ipa": "/rest/",
+      "vi": "nghỉ ngơi"
+    },
+    {
+      "en": "sleep",
+      "type": "verb",
+      "ipa": "/sliːp/",
+      "vi": "giấc ngủ"
+    },
+    {
+      "en": "exercise",
+      "type": "verb",
+      "ipa": "/ˈeksəsaɪz/",
+      "vi": "tập thể dục"
+    },
+    {
+      "en": "workout",
+      "type": "noun",
+      "ipa": "/ˈwɜːkaʊt/",
+      "vi": "buổi tập luyện"
+    },
+    {
+      "en": "diet",
+      "type": "noun",
+      "ipa": "/ˈdaɪət/",
+      "vi": "chế độ ăn"
+    },
+    {
+      "en": "nutrition",
+      "type": "noun",
+      "ipa": "/njuˈtrɪʃn/",
+      "vi": "dinh dưỡng"
+    },
+    {
+      "en": "calories",
+      "type": "noun",
+      "ipa": "/ˈkæləriz/",
+      "vi": "calo"
+    },
+    {
+      "en": "weight",
+      "type": "noun",
+      "ipa": "/weɪt/",
+      "vi": "cân nặng"
+    },
+    {
+      "en": "blood pressure",
+      "type": "phrase",
+      "ipa": "/ˈblʌd preʃə(r)/",
+      "vi": "huyết áp"
+    },
+    {
+      "en": "heartbeat",
+      "type": "noun",
+      "ipa": "/ˈhɑːtbiːt/",
+      "vi": "nhịp tim"
+    },
+    {
+      "en": "temperature",
+      "type": "noun",
+      "ipa": "/ˈtemprətʃə(r)/",
+      "vi": "nhiệt độ cơ thể"
+    },
+    {
+      "en": "vaccine",
+      "type": "noun",
+      "ipa": "/ˈvæksiːn/",
+      "vi": "vắc-xin"
+    },
+    {
+      "en": "appointment",
+      "type": "noun",
+      "ipa": "/əˈpɔɪntmənt/",
+      "vi": "cuộc hẹn"
+    },
+    {
+      "en": "check-up",
+      "type": "noun",
+      "ipa": "/ˈtʃek ʌp/",
+      "vi": "khám sức khỏe định kỳ"
+    },
+    {
+      "en": "emergency",
+      "type": "noun",
+      "ipa": "/ɪˈmɜːdʒənsi/",
+      "vi": "tình huống khẩn cấp"
+    },
+    {
+      "en": "ambulance",
+      "type": "noun",
+      "ipa": "/ˈæmbjələns/",
+      "vi": "xe cấp cứu"
+    },
+    {
+      "en": "surgery",
+      "type": "noun",
+      "ipa": "/ˈsɜːdʒəri/",
+      "vi": "phẫu thuật"
+    },
+    {
+      "en": "doctor’s office",
+      "type": "phrase",
+      "ipa": "/ˈdɒktəz ˈɒfɪs/",
+      "vi": "phòng khám bác sĩ"
+    }
+  ],
+  "word_count": 48
+}

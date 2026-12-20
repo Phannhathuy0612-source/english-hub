@@ -1,0 +1,302 @@
+{
+  "id": 15,
+  "title_en": "Art & Entertainment",
+  "title_vi": "Nghệ thuật & Giải trí",
+  "words": [
+    {
+      "en": "art",
+      "type": "noun",
+      "ipa": "/ɑːt/",
+      "vi": "nghệ thuật"
+    },
+    {
+      "en": "artist",
+      "type": "noun",
+      "ipa": "/ˈɑːtɪst/",
+      "vi": "nghệ sĩ"
+    },
+    {
+      "en": "painting",
+      "type": "noun",
+      "ipa": "/ˈpeɪntɪŋ/",
+      "vi": "bức tranh"
+    },
+    {
+      "en": "draw",
+      "type": "verb",
+      "ipa": "/drɔː/",
+      "vi": "vẽ"
+    },
+    {
+      "en": "sketch",
+      "type": "noun",
+      "ipa": "/sketʃ/",
+      "vi": "phác họa"
+    },
+    {
+      "en": "sculpture",
+      "type": "noun",
+      "ipa": "/ˈskʌlptʃə(r)/",
+      "vi": "điêu khắc"
+    },
+    {
+      "en": "music",
+      "type": "adj",
+      "ipa": "/ˈmjuːzɪk/",
+      "vi": "âm nhạc"
+    },
+    {
+      "en": "musician",
+      "type": "noun",
+      "ipa": "/mjuˈzɪʃn/",
+      "vi": "nhạc sĩ"
+    },
+    {
+      "en": "song",
+      "type": "noun",
+      "ipa": "/sɒŋ/",
+      "vi": "bài hát"
+    },
+    {
+      "en": "sing",
+      "type": "verb",
+      "ipa": "/sɪŋ/",
+      "vi": "hát"
+    },
+    {
+      "en": "band",
+      "type": "noun",
+      "ipa": "/bænd/",
+      "vi": "ban nhạc"
+    },
+    {
+      "en": "concert",
+      "type": "noun",
+      "ipa": "/ˈkɒnsət/",
+      "vi": "buổi hòa nhạc"
+    },
+    {
+      "en": "album",
+      "type": "noun",
+      "ipa": "/ˈælbəm/",
+      "vi": "album nhạc"
+    },
+    {
+      "en": "dance",
+      "type": "verb",
+      "ipa": "/dɑːns/",
+      "vi": "nhảy"
+    },
+    {
+      "en": "dancer",
+      "type": "noun",
+      "ipa": "/ˈdɑːnsə(r)/",
+      "vi": "vũ công"
+    },
+    {
+      "en": "movie",
+      "type": "noun",
+      "ipa": "/ˈmuːvi/",
+      "vi": "phim"
+    },
+    {
+      "en": "actor",
+      "type": "noun",
+      "ipa": "/ˈæktə(r)/",
+      "vi": "diễn viên nam"
+    },
+    {
+      "en": "actress",
+      "type": "noun",
+      "ipa": "/ˈæktrəs/",
+      "vi": "diễn viên nữ"
+    },
+    {
+      "en": "theater",
+      "type": "noun",
+      "ipa": "/ˈθɪətə(r)/",
+      "vi": "rạp hát, sân khấu"
+    },
+    {
+      "en": "play (n)",
+      "type": "phrase",
+      "ipa": "/pleɪ/",
+      "vi": "vở kịch"
+    },
+    {
+      "en": "script",
+      "type": "noun",
+      "ipa": "/skrɪpt/",
+      "vi": "kịch bản"
+    },
+    {
+      "en": "director",
+      "type": "noun",
+      "ipa": "/dəˈrektə(r)/",
+      "vi": "đạo diễn"
+    },
+    {
+      "en": "screen",
+      "type": "noun",
+      "ipa": "/skriːn/",
+      "vi": "màn hình, màn ảnh"
+    },
+    {
+      "en": "ticket",
+      "type": "noun",
+      "ipa": "/ˈtɪkɪt/",
+      "vi": "vé"
+    },
+    {
+      "en": "stage",
+      "type": "noun",
+      "ipa": "/steɪdʒ/",
+      "vi": "sân khấu"
+    },
+    {
+      "en": "audience",
+      "type": "noun",
+      "ipa": "/ˈɔːdiəns/",
+      "vi": "khán giả"
+    },
+    {
+      "en": "show",
+      "type": "verb",
+      "ipa": "/ʃəʊ/",
+      "vi": "chương trình"
+    },
+    {
+      "en": "channel",
+      "type": "noun",
+      "ipa": "/ˈtʃænl/",
+      "vi": "kênh truyền hình"
+    },
+    {
+      "en": "TV",
+      "type": "noun",
+      "ipa": "/ˌtiːˈviː/",
+      "vi": "tivi"
+    },
+    {
+      "en": "entertainment",
+      "type": "verb",
+      "ipa": "/ˌentəˈteɪnmənt/",
+      "vi": "giải trí"
+    },
+    {
+      "en": "photography",
+      "type": "noun",
+      "ipa": "/fəˈtɒɡrəfi/",
+      "vi": "nhiếp ảnh"
+    },
+    {
+      "en": "photo",
+      "type": "noun",
+      "ipa": "/ˈfəʊtəʊ/",
+      "vi": "bức ảnh"
+    },
+    {
+      "en": "camera",
+      "type": "noun",
+      "ipa": "/ˈkæmərə/",
+      "vi": "máy ảnh"
+    },
+    {
+      "en": "film (n)",
+      "type": "phrase",
+      "ipa": "/fɪlm/",
+      "vi": "phim"
+    },
+    {
+      "en": "edit",
+      "type": "noun",
+      "ipa": "/ˈedɪt/",
+      "vi": "chỉnh sửa (ảnh/video)"
+    },
+    {
+      "en": "sound",
+      "type": "noun",
+      "ipa": "/saʊnd/",
+      "vi": "âm thanh"
+    },
+    {
+      "en": "light",
+      "type": "noun",
+      "ipa": "/laɪt/",
+      "vi": "ánh sáng"
+    },
+    {
+      "en": "visual",
+      "type": "noun",
+      "ipa": "/ˈvɪʒuəl/",
+      "vi": "hình ảnh, thị giác"
+    },
+    {
+      "en": "animation",
+      "type": "noun",
+      "ipa": "/ˌænɪˈmeɪʃn/",
+      "vi": "hoạt hình, hoạt họa"
+    },
+    {
+      "en": "cartoon",
+      "type": "noun",
+      "ipa": "/kɑːˈtuːn/",
+      "vi": "phim hoạt hình"
+    },
+    {
+      "en": "gallery",
+      "type": "noun",
+      "ipa": "/ˈɡæləri/",
+      "vi": "phòng trưng bày nghệ thuật"
+    },
+    {
+      "en": "exhibition",
+      "type": "noun",
+      "ipa": "/ˌeksɪˈbɪʃn/",
+      "vi": "triển lãm"
+    },
+    {
+      "en": "audience rating",
+      "type": "phrase",
+      "ipa": "/ˈreɪtɪŋ/",
+      "vi": "đánh giá của khán giả"
+    },
+    {
+      "en": "review",
+      "type": "verb",
+      "ipa": "/rɪˈvjuː/",
+      "vi": "nhận xét, đánh giá"
+    },
+    {
+      "en": "drum",
+      "type": "noun",
+      "ipa": "/drʌm/",
+      "vi": "trống"
+    },
+    {
+      "en": "guitar",
+      "type": "noun",
+      "ipa": "/ɡɪˈtɑː(r)/",
+      "vi": "đàn guitar"
+    },
+    {
+      "en": "piano",
+      "type": "noun",
+      "ipa": "/piˈænəʊ/",
+      "vi": "đàn piano"
+    },
+    {
+      "en": "microphone",
+      "type": "noun",
+      "ipa": "/ˈmaɪkrəfəʊn/",
+      "vi": "micro"
+    },
+    {
+      "en": "speaker",
+      "type": "noun",
+      "ipa": "/ˈspiːkə(r)/",
+      "vi": "loa"
+    }
+  ],
+  "word_count": 49
+}

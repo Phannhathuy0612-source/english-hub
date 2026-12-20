@@ -1,0 +1,314 @@
+{
+  "id": 5,
+  "title_en": "Food & Drinks",
+  "title_vi": "Đồ ăn & Đồ uống",
+  "words": [
+    {
+      "en": "food",
+      "type": "noun",
+      "ipa": "/fuːd/",
+      "vi": "đồ ăn"
+    },
+    {
+      "en": "drink",
+      "type": "verb",
+      "ipa": "/drɪŋk/",
+      "vi": "đồ uống"
+    },
+    {
+      "en": "meal",
+      "type": "noun",
+      "ipa": "/miːl/",
+      "vi": "bữa ăn"
+    },
+    {
+      "en": "breakfast",
+      "type": "noun",
+      "ipa": "/ˈbrekfəst/",
+      "vi": "bữa sáng"
+    },
+    {
+      "en": "lunch",
+      "type": "noun",
+      "ipa": "/lʌntʃ/",
+      "vi": "bữa trưa"
+    },
+    {
+      "en": "dinner",
+      "type": "noun",
+      "ipa": "/ˈdɪnə(r)/",
+      "vi": "bữa tối"
+    },
+    {
+      "en": "snack",
+      "type": "noun",
+      "ipa": "/snæk/",
+      "vi": "món ăn nhẹ"
+    },
+    {
+      "en": "water",
+      "type": "noun",
+      "ipa": "/ˈwɔːtə(r)/",
+      "vi": "nước"
+    },
+    {
+      "en": "juice",
+      "type": "noun",
+      "ipa": "/dʒuːs/",
+      "vi": "nước ép"
+    },
+    {
+      "en": "soda",
+      "type": "noun",
+      "ipa": "/ˈsəʊdə/",
+      "vi": "nước ngọt có ga"
+    },
+    {
+      "en": "coffee",
+      "type": "noun",
+      "ipa": "/ˈkɒfi/",
+      "vi": "cà phê"
+    },
+    {
+      "en": "tea",
+      "type": "noun",
+      "ipa": "/tiː/",
+      "vi": "trà"
+    },
+    {
+      "en": "milk",
+      "type": "noun",
+      "ipa": "/mɪlk/",
+      "vi": "sữa"
+    },
+    {
+      "en": "bread",
+      "type": "noun",
+      "ipa": "/bred/",
+      "vi": "bánh mì"
+    },
+    {
+      "en": "rice",
+      "type": "noun",
+      "ipa": "/raɪs/",
+      "vi": "cơm, gạo"
+    },
+    {
+      "en": "noodle",
+      "type": "noun",
+      "ipa": "/ˈnuːdl/",
+      "vi": "mì"
+    },
+    {
+      "en": "soup",
+      "type": "noun",
+      "ipa": "/suːp/",
+      "vi": "súp"
+    },
+    {
+      "en": "salad",
+      "type": "noun",
+      "ipa": "/ˈsæləd/",
+      "vi": "món salad"
+    },
+    {
+      "en": "egg",
+      "type": "noun",
+      "ipa": "/eɡ/",
+      "vi": "trứng"
+    },
+    {
+      "en": "meat",
+      "type": "noun",
+      "ipa": "/miːt/",
+      "vi": "thịt"
+    },
+    {
+      "en": "chicken",
+      "type": "noun",
+      "ipa": "/ˈtʃɪkɪn/",
+      "vi": "thịt gà"
+    },
+    {
+      "en": "beef",
+      "type": "noun",
+      "ipa": "/biːf/",
+      "vi": "thịt bò"
+    },
+    {
+      "en": "pork",
+      "type": "noun",
+      "ipa": "/pɔːk/",
+      "vi": "thịt heo"
+    },
+    {
+      "en": "fish",
+      "type": "noun",
+      "ipa": "/fɪʃ/",
+      "vi": "cá"
+    },
+    {
+      "en": "shrimp",
+      "type": "noun",
+      "ipa": "/ʃrɪmp/",
+      "vi": "tôm"
+    },
+    {
+      "en": "vegetable",
+      "type": "adj",
+      "ipa": "/ˈvedʒtəbl/",
+      "vi": "rau"
+    },
+    {
+      "en": "fruit",
+      "type": "noun",
+      "ipa": "/fruːt/",
+      "vi": "trái cây"
+    },
+    {
+      "en": "apple",
+      "type": "noun",
+      "ipa": "/ˈæpl/",
+      "vi": "táo"
+    },
+    {
+      "en": "banana",
+      "type": "noun",
+      "ipa": "/bəˈnɑːnə/",
+      "vi": "chuối"
+    },
+    {
+      "en": "orange",
+      "type": "noun",
+      "ipa": "/ˈɒrɪndʒ/",
+      "vi": "cam"
+    },
+    {
+      "en": "grape",
+      "type": "noun",
+      "ipa": "/ɡreɪp/",
+      "vi": "nho"
+    },
+    {
+      "en": "strawberry",
+      "type": "noun",
+      "ipa": "/ˈstrɔːbəri/",
+      "vi": "dâu"
+    },
+    {
+      "en": "sugar",
+      "type": "noun",
+      "ipa": "/ˈʃʊɡə(r)/",
+      "vi": "đường"
+    },
+    {
+      "en": "salt",
+      "type": "noun",
+      "ipa": "/sɔːlt/",
+      "vi": "muối"
+    },
+    {
+      "en": "pepper",
+      "type": "noun",
+      "ipa": "/ˈpepə(r)/",
+      "vi": "tiêu"
+    },
+    {
+      "en": "oil",
+      "type": "noun",
+      "ipa": "/ɔɪl/",
+      "vi": "dầu"
+    },
+    {
+      "en": "butter",
+      "type": "noun",
+      "ipa": "/ˈbʌtə(r)/",
+      "vi": "bơ"
+    },
+    {
+      "en": "cheese",
+      "type": "noun",
+      "ipa": "/tʃiːz/",
+      "vi": "phô mai"
+    },
+    {
+      "en": "sandwich",
+      "type": "noun",
+      "ipa": "/ˈsænwɪtʃ/",
+      "vi": "bánh mì kẹp"
+    },
+    {
+      "en": "hamburger",
+      "type": "noun",
+      "ipa": "/ˈhæmbɜːɡə(r)/",
+      "vi": "bánh hamburger"
+    },
+    {
+      "en": "pizza",
+      "type": "noun",
+      "ipa": "/ˈpiːtsə/",
+      "vi": "pizza"
+    },
+    {
+      "en": "ice cream",
+      "type": "phrase",
+      "ipa": "/ˈaɪs kriːm/",
+      "vi": "kem"
+    },
+    {
+      "en": "cake",
+      "type": "noun",
+      "ipa": "/keɪk/",
+      "vi": "bánh ngọt"
+    },
+    {
+      "en": "biscuit",
+      "type": "noun",
+      "ipa": "/ˈbɪskɪt/",
+      "vi": "bánh quy"
+    },
+    {
+      "en": "chopsticks",
+      "type": "noun",
+      "ipa": "/ˈtʃɒpstɪks/",
+      "vi": "đũa"
+    },
+    {
+      "en": "spoon",
+      "type": "noun",
+      "ipa": "/spuːn/",
+      "vi": "muỗng"
+    },
+    {
+      "en": "fork",
+      "type": "noun",
+      "ipa": "/fɔːk/",
+      "vi": "nĩa"
+    },
+    {
+      "en": "knife",
+      "type": "noun",
+      "ipa": "/naɪf/",
+      "vi": "dao"
+    },
+    {
+      "en": "plate",
+      "type": "verb",
+      "ipa": "/pleɪt/",
+      "vi": "đĩa"
+    },
+    {
+      "en": "bowl",
+      "type": "noun",
+      "ipa": "/bəʊl/",
+      "vi": "tô, bát"
+    },
+    {
+      "en": "menu",
+      "type": "noun",
+      "ipa": "/ˈmenjuː/",
+      "vi": "thực đơn"
+    }
+  ],
+  "word_count": 51
+}

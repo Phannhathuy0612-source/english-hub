@@ -1,0 +1,308 @@
+{
+  "id": 14,
+  "title_en": "Sports",
+  "title_vi": "Thể thao",
+  "words": [
+    {
+      "en": "sport",
+      "type": "noun",
+      "ipa": "/spɔːt/",
+      "vi": "thể thao"
+    },
+    {
+      "en": "game",
+      "type": "noun",
+      "ipa": "/ɡeɪm/",
+      "vi": "trò chơi, trận đấu"
+    },
+    {
+      "en": "team",
+      "type": "noun",
+      "ipa": "/tiːm/",
+      "vi": "đội"
+    },
+    {
+      "en": "player",
+      "type": "noun",
+      "ipa": "/ˈpleɪə(r)/",
+      "vi": "cầu thủ, người chơi"
+    },
+    {
+      "en": "coach",
+      "type": "noun",
+      "ipa": "/kəʊtʃ/",
+      "vi": "huấn luyện viên"
+    },
+    {
+      "en": "referee",
+      "type": "noun",
+      "ipa": "/ˌrefəˈriː/",
+      "vi": "trọng tài"
+    },
+    {
+      "en": "athlete",
+      "type": "noun",
+      "ipa": "/ˈæθliːt/",
+      "vi": "vận động viên"
+    },
+    {
+      "en": "fan",
+      "type": "noun",
+      "ipa": "/fæn/",
+      "vi": "người hâm mộ"
+    },
+    {
+      "en": "stadium",
+      "type": "noun",
+      "ipa": "/ˈsteɪdiəm/",
+      "vi": "sân vận động"
+    },
+    {
+      "en": "field",
+      "type": "noun",
+      "ipa": "/fiːld/",
+      "vi": "sân (bóng đá, bóng chày...)"
+    },
+    {
+      "en": "court",
+      "type": "noun",
+      "ipa": "/kɔːt/",
+      "vi": "sân (tennis, bóng rổ...)"
+    },
+    {
+      "en": "match",
+      "type": "noun",
+      "ipa": "/mætʃ/",
+      "vi": "trận đấu"
+    },
+    {
+      "en": "tournament",
+      "type": "verb",
+      "ipa": "/ˈtʊənəmənt/",
+      "vi": "giải đấu"
+    },
+    {
+      "en": "medal",
+      "type": "noun",
+      "ipa": "/ˈmedl/",
+      "vi": "huy chương"
+    },
+    {
+      "en": "goal",
+      "type": "noun",
+      "ipa": "/ɡəʊl/",
+      "vi": "bàn thắng"
+    },
+    {
+      "en": "score",
+      "type": "noun",
+      "ipa": "/skɔː(r)/",
+      "vi": "điểm số, ghi điểm"
+    },
+    {
+      "en": "win",
+      "type": "verb",
+      "ipa": "/wɪn/",
+      "vi": "thắng"
+    },
+    {
+      "en": "lose",
+      "type": "verb",
+      "ipa": "/luːz/",
+      "vi": "thua"
+    },
+    {
+      "en": "tie",
+      "type": "noun",
+      "ipa": "/taɪ/",
+      "vi": "hòa"
+    },
+    {
+      "en": "practice",
+      "type": "noun",
+      "ipa": "/ˈpræktɪs/",
+      "vi": "luyện tập"
+    },
+    {
+      "en": "train",
+      "type": "verb",
+      "ipa": "/treɪn/",
+      "vi": "huấn luyện"
+    },
+    {
+      "en": "run",
+      "type": "verb",
+      "ipa": "/rʌn/",
+      "vi": "chạy"
+    },
+    {
+      "en": "jump",
+      "type": "verb",
+      "ipa": "/dʒʌmp/",
+      "vi": "nhảy"
+    },
+    {
+      "en": "swim",
+      "type": "verb",
+      "ipa": "/swɪm/",
+      "vi": "bơi"
+    },
+    {
+      "en": "kick",
+      "type": "noun",
+      "ipa": "/kɪk/",
+      "vi": "đá"
+    },
+    {
+      "en": "throw",
+      "type": "noun",
+      "ipa": "/θrəʊ/",
+      "vi": "ném"
+    },
+    {
+      "en": "catch",
+      "type": "noun",
+      "ipa": "/kætʃ/",
+      "vi": "bắt"
+    },
+    {
+      "en": "hit",
+      "type": "noun",
+      "ipa": "/hɪt/",
+      "vi": "đánh, đập"
+    },
+    {
+      "en": "shoot",
+      "type": "noun",
+      "ipa": "/ʃuːt/",
+      "vi": "sút bóng, bắn"
+    },
+    {
+      "en": "pass",
+      "type": "verb",
+      "ipa": "/pɑːs/",
+      "vi": "chuyền bóng"
+    },
+    {
+      "en": "referee whistle",
+      "type": "phrase",
+      "ipa": "/ˈwɪsl/",
+      "vi": "còi trọng tài"
+    },
+    {
+      "en": "uniform",
+      "type": "noun",
+      "ipa": "/ˈjuːnɪfɔːm/",
+      "vi": "đồng phục thể thao"
+    },
+    {
+      "en": "equipment",
+      "type": "noun",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "vi": "dụng cụ"
+    },
+    {
+      "en": "ball",
+      "type": "noun",
+      "ipa": "/bɔːl/",
+      "vi": "quả bóng"
+    },
+    {
+      "en": "racket",
+      "type": "noun",
+      "ipa": "/ˈrækɪt/",
+      "vi": "vợt"
+    },
+    {
+      "en": "bat",
+      "type": "noun",
+      "ipa": "/bæt/",
+      "vi": "gậy (bóng chày)"
+    },
+    {
+      "en": "helmet",
+      "type": "noun",
+      "ipa": "/ˈhelmɪt/",
+      "vi": "mũ bảo hộ"
+    },
+    {
+      "en": "jersey",
+      "type": "noun",
+      "ipa": "/ˈdʒɜːzi/",
+      "vi": "áo thi đấu"
+    },
+    {
+      "en": "swimming",
+      "type": "noun",
+      "ipa": "/ˈswɪmɪŋ/",
+      "vi": "môn bơi lội"
+    },
+    {
+      "en": "basketball",
+      "type": "noun",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "vi": "bóng rổ"
+    },
+    {
+      "en": "football (soccer)",
+      "type": "phrase",
+      "ipa": "/ˈfʊtbɔːl/",
+      "vi": "bóng đá"
+    },
+    {
+      "en": "tennis",
+      "type": "noun",
+      "ipa": "/ˈtenɪs/",
+      "vi": "tennis"
+    },
+    {
+      "en": "volleyball",
+      "type": "noun",
+      "ipa": "/ˈvɒlibɔːl/",
+      "vi": "bóng chuyền"
+    },
+    {
+      "en": "badminton",
+      "type": "noun",
+      "ipa": "/ˈbædmɪntən/",
+      "vi": "cầu lông"
+    },
+    {
+      "en": "table tennis",
+      "type": "phrase",
+      "ipa": "/ˈteɪbl ˈtenɪs/",
+      "vi": "bóng bàn"
+    },
+    {
+      "en": "gymnastics",
+      "type": "noun",
+      "ipa": "/dʒɪmˈnæstɪks/",
+      "vi": "thể dục dụng cụ"
+    },
+    {
+      "en": "running",
+      "type": "verb",
+      "ipa": "/ˈrʌnɪŋ/",
+      "vi": "chạy bộ"
+    },
+    {
+      "en": "cycling",
+      "type": "noun",
+      "ipa": "/ˈsaɪklɪŋ/",
+      "vi": "đạp xe"
+    },
+    {
+      "en": "hiking",
+      "type": "verb",
+      "ipa": "/ˈhaɪkɪŋ/",
+      "vi": "đi bộ đường dài"
+    },
+    {
+      "en": "yoga",
+      "type": "noun",
+      "ipa": "/ˈjəʊɡə/",
+      "vi": "yoga"
+    }
+  ],
+  "word_count": 50
+}

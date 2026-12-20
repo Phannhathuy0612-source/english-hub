@@ -1,0 +1,302 @@
+{
+  "id": 11,
+  "title_en": "Technology",
+  "title_vi": "Công nghệ",
+  "words": [
+    {
+      "en": "technology",
+      "type": "noun",
+      "ipa": "/tekˈnɒlədʒi/",
+      "vi": "công nghệ"
+    },
+    {
+      "en": "computer",
+      "type": "noun",
+      "ipa": "/kəmˈpjuːtə(r)/",
+      "vi": "máy tính"
+    },
+    {
+      "en": "laptop",
+      "type": "noun",
+      "ipa": "/ˈlæptɒp/",
+      "vi": "máy tính xách tay"
+    },
+    {
+      "en": "tablet",
+      "type": "noun",
+      "ipa": "/ˈtæblət/",
+      "vi": "máy tính bảng"
+    },
+    {
+      "en": "smartphone",
+      "type": "noun",
+      "ipa": "/ˈsmɑːtfəʊn/",
+      "vi": "điện thoại thông minh"
+    },
+    {
+      "en": "screen",
+      "type": "noun",
+      "ipa": "/skriːn/",
+      "vi": "màn hình"
+    },
+    {
+      "en": "keyboard",
+      "type": "noun",
+      "ipa": "/ˈkiːbɔːd/",
+      "vi": "bàn phím"
+    },
+    {
+      "en": "mouse",
+      "type": "noun",
+      "ipa": "/maʊs/",
+      "vi": "chuột máy tính"
+    },
+    {
+      "en": "monitor",
+      "type": "noun",
+      "ipa": "/ˈmɒnɪtə(r)/",
+      "vi": "màn hình máy tính"
+    },
+    {
+      "en": "printer",
+      "type": "noun",
+      "ipa": "/ˈprɪntə(r)/",
+      "vi": "máy in"
+    },
+    {
+      "en": "speaker",
+      "type": "noun",
+      "ipa": "/ˈspiːkə(r)/",
+      "vi": "loa"
+    },
+    {
+      "en": "earphones",
+      "type": "noun",
+      "ipa": "/ˈɪəfəʊnz/",
+      "vi": "tai nghe"
+    },
+    {
+      "en": "cable",
+      "type": "adj",
+      "ipa": "/ˈkeɪbl/",
+      "vi": "dây cáp"
+    },
+    {
+      "en": "charger",
+      "type": "noun",
+      "ipa": "/ˈtʃɑːdʒə(r)/",
+      "vi": "sạc"
+    },
+    {
+      "en": "battery",
+      "type": "noun",
+      "ipa": "/ˈbætəri/",
+      "vi": "pin"
+    },
+    {
+      "en": "Wi-Fi",
+      "type": "noun",
+      "ipa": "/ˈwaɪ faɪ/",
+      "vi": "kết nối không dây"
+    },
+    {
+      "en": "internet",
+      "type": "noun",
+      "ipa": "/ˈɪntənet/",
+      "vi": "mạng internet"
+    },
+    {
+      "en": "website",
+      "type": "noun",
+      "ipa": "/ˈwebsaɪt/",
+      "vi": "trang web"
+    },
+    {
+      "en": "browser",
+      "type": "noun",
+      "ipa": "/ˈbraʊzə(r)/",
+      "vi": "trình duyệt"
+    },
+    {
+      "en": "app",
+      "type": "noun",
+      "ipa": "/æp/",
+      "vi": "ứng dụng"
+    },
+    {
+      "en": "software",
+      "type": "noun",
+      "ipa": "/ˈsɒftweə(r)/",
+      "vi": "phần mềm"
+    },
+    {
+      "en": "hardware",
+      "type": "noun",
+      "ipa": "/ˈhɑːdweə(r)/",
+      "vi": "phần cứng"
+    },
+    {
+      "en": "program",
+      "type": "noun",
+      "ipa": "/ˈprəʊɡræm/",
+      "vi": "chương trình (máy tính)"
+    },
+    {
+      "en": "install",
+      "type": "noun",
+      "ipa": "/ɪnˈstɔːl/",
+      "vi": "cài đặt"
+    },
+    {
+      "en": "download",
+      "type": "noun",
+      "ipa": "/ˈdaʊnləʊd/",
+      "vi": "tải xuống"
+    },
+    {
+      "en": "upload",
+      "type": "noun",
+      "ipa": "/ˈʌpləʊd/",
+      "vi": "tải lên"
+    },
+    {
+      "en": "click",
+      "type": "noun",
+      "ipa": "/klɪk/",
+      "vi": "nhấp chuột"
+    },
+    {
+      "en": "open",
+      "type": "verb",
+      "ipa": "/ˈəʊpən/",
+      "vi": "mở"
+    },
+    {
+      "en": "close",
+      "type": "verb",
+      "ipa": "/kləʊz/",
+      "vi": "đóng"
+    },
+    {
+      "en": "log in",
+      "type": "phrase",
+      "ipa": "/lɒɡ ɪn/",
+      "vi": "đăng nhập"
+    },
+    {
+      "en": "log out",
+      "type": "phrase",
+      "ipa": "/lɒɡ aʊt/",
+      "vi": "đăng xuất"
+    },
+    {
+      "en": "password",
+      "type": "noun",
+      "ipa": "/ˈpɑːswɜːd/",
+      "vi": "mật khẩu"
+    },
+    {
+      "en": "username",
+      "type": "noun",
+      "ipa": "/ˈjuːzəneɪm/",
+      "vi": "tên đăng nhập"
+    },
+    {
+      "en": "email",
+      "type": "noun",
+      "ipa": "/ˈiːmeɪl/",
+      "vi": "thư điện tử"
+    },
+    {
+      "en": "message",
+      "type": "noun",
+      "ipa": "/ˈmesɪdʒ/",
+      "vi": "tin nhắn"
+    },
+    {
+      "en": "file",
+      "type": "noun",
+      "ipa": "/faɪl/",
+      "vi": "tập tin"
+    },
+    {
+      "en": "folder",
+      "type": "noun",
+      "ipa": "/ˈfəʊldə(r)/",
+      "vi": "thư mục"
+    },
+    {
+      "en": "document",
+      "type": "noun",
+      "ipa": "/ˈdɒkjumənt/",
+      "vi": "tài liệu"
+    },
+    {
+      "en": "video call",
+      "type": "phrase",
+      "ipa": "/ˈvɪdiəʊ kɔːl/",
+      "vi": "cuộc gọi video"
+    },
+    {
+      "en": "chat",
+      "type": "noun",
+      "ipa": "/tʃæt/",
+      "vi": "trò chuyện"
+    },
+    {
+      "en": "social media",
+      "type": "phrase",
+      "ipa": "/ˈsəʊʃl ˈmiːdiə/",
+      "vi": "mạng xã hội"
+    },
+    {
+      "en": "screen time",
+      "type": "phrase",
+      "ipa": "/skriːn taɪm/",
+      "vi": "thời gian dùng màn hình"
+    },
+    {
+      "en": "settings",
+      "type": "noun",
+      "ipa": "/ˈsetɪŋz/",
+      "vi": "cài đặt"
+    },
+    {
+      "en": "update",
+      "type": "verb",
+      "ipa": "/ˈʌpdeɪt/",
+      "vi": "cập nhật"
+    },
+    {
+      "en": "notification",
+      "type": "noun",
+      "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
+      "vi": "thông báo"
+    },
+    {
+      "en": "account",
+      "type": "noun",
+      "ipa": "/əˈkaʊnt/",
+      "vi": "tài khoản"
+    },
+    {
+      "en": "data",
+      "type": "noun",
+      "ipa": "/ˈdeɪtə/",
+      "vi": "dữ liệu"
+    },
+    {
+      "en": "storage",
+      "type": "noun",
+      "ipa": "/ˈstɔːrɪdʒ/",
+      "vi": "bộ nhớ, lưu trữ"
+    },
+    {
+      "en": "cloud",
+      "type": "noun",
+      "ipa": "/klaʊd/",
+      "vi": "điện toán đám mây"
+    }
+  ],
+  "word_count": 49
+}

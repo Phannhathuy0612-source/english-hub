@@ -1,0 +1,308 @@
+{
+  "id": 7,
+  "title_en": "Shopping",
+  "title_vi": "Mua sắm",
+  "words": [
+    {
+      "en": "shop",
+      "type": "noun",
+      "ipa": "/ʃɒp/",
+      "vi": "cửa hàng"
+    },
+    {
+      "en": "shopping",
+      "type": "noun",
+      "ipa": "/ˈʃɒpɪŋ/",
+      "vi": "việc mua sắm"
+    },
+    {
+      "en": "mall",
+      "type": "noun",
+      "ipa": "/mɔːl/",
+      "vi": "trung tâm thương mại"
+    },
+    {
+      "en": "market",
+      "type": "noun",
+      "ipa": "/ˈmɑːkɪt/",
+      "vi": "chợ"
+    },
+    {
+      "en": "store",
+      "type": "noun",
+      "ipa": "/stɔː(r)/",
+      "vi": "cửa hàng"
+    },
+    {
+      "en": "cashier",
+      "type": "noun",
+      "ipa": "/kæˈʃɪə(r)/",
+      "vi": "thu ngân"
+    },
+    {
+      "en": "customer",
+      "type": "noun",
+      "ipa": "/ˈkʌstəmə(r)/",
+      "vi": "khách hàng"
+    },
+    {
+      "en": "price",
+      "type": "noun",
+      "ipa": "/praɪs/",
+      "vi": "giá"
+    },
+    {
+      "en": "sale",
+      "type": "noun",
+      "ipa": "/seɪl/",
+      "vi": "đợt giảm giá"
+    },
+    {
+      "en": "discount",
+      "type": "noun",
+      "ipa": "/ˈdɪskaʊnt/",
+      "vi": "giảm giá"
+    },
+    {
+      "en": "receipt",
+      "type": "noun",
+      "ipa": "/rɪˈsiːt/",
+      "vi": "hóa đơn"
+    },
+    {
+      "en": "bill",
+      "type": "noun",
+      "ipa": "/bɪl/",
+      "vi": "hóa đơn/thanh toán"
+    },
+    {
+      "en": "coin",
+      "type": "noun",
+      "ipa": "/kɔɪn/",
+      "vi": "tiền xu"
+    },
+    {
+      "en": "note",
+      "type": "noun",
+      "ipa": "/nəʊt/",
+      "vi": "tiền giấy"
+    },
+    {
+      "en": "cash",
+      "type": "noun",
+      "ipa": "/kæʃ/",
+      "vi": "tiền mặt"
+    },
+    {
+      "en": "credit card",
+      "type": "phrase",
+      "ipa": "/ˈkredɪt kɑːd/",
+      "vi": "thẻ tín dụng"
+    },
+    {
+      "en": "wallet",
+      "type": "noun",
+      "ipa": "/ˈwɒlɪt/",
+      "vi": "ví nam"
+    },
+    {
+      "en": "purse",
+      "type": "noun",
+      "ipa": "/pɜːs/",
+      "vi": "ví nữ"
+    },
+    {
+      "en": "bag",
+      "type": "noun",
+      "ipa": "/bæɡ/",
+      "vi": "túi"
+    },
+    {
+      "en": "basket",
+      "type": "noun",
+      "ipa": "/ˈbɑːskɪt/",
+      "vi": "giỏ"
+    },
+    {
+      "en": "cart",
+      "type": "noun",
+      "ipa": "/kɑːt/",
+      "vi": "xe đẩy"
+    },
+    {
+      "en": "product",
+      "type": "noun",
+      "ipa": "/ˈprɒdʌkt/",
+      "vi": "sản phẩm"
+    },
+    {
+      "en": "goods",
+      "type": "noun",
+      "ipa": "/ɡʊdz/",
+      "vi": "hàng hóa"
+    },
+    {
+      "en": "item",
+      "type": "noun",
+      "ipa": "/ˈaɪtəm/",
+      "vi": "món hàng"
+    },
+    {
+      "en": "brand",
+      "type": "noun",
+      "ipa": "/brænd/",
+      "vi": "thương hiệu"
+    },
+    {
+      "en": "size",
+      "type": "verb",
+      "ipa": "/saɪz/",
+      "vi": "kích cỡ"
+    },
+    {
+      "en": "color",
+      "type": "noun",
+      "ipa": "/ˈkʌlə(r)/",
+      "vi": "màu sắc"
+    },
+    {
+      "en": "fit",
+      "type": "adv",
+      "ipa": "/fɪt/",
+      "vi": "vừa vặn"
+    },
+    {
+      "en": "try on",
+      "type": "phrase",
+      "ipa": "/traɪ ɒn/",
+      "vi": "thử đồ"
+    },
+    {
+      "en": "change room",
+      "type": "phrase",
+      "ipa": "/ˈtʃeɪndʒ ruːm/",
+      "vi": "phòng thử đồ"
+    },
+    {
+      "en": "shopping list",
+      "type": "phrase",
+      "ipa": "/ˈʃɒpɪŋ lɪst/",
+      "vi": "danh sách mua sắm"
+    },
+    {
+      "en": "shelf",
+      "type": "noun",
+      "ipa": "/ʃelf/",
+      "vi": "kệ hàng"
+    },
+    {
+      "en": "checkout",
+      "type": "noun",
+      "ipa": "/ˈtʃekaʊt/",
+      "vi": "quầy thanh toán"
+    },
+    {
+      "en": "barcode",
+      "type": "noun",
+      "ipa": "/ˈbɑːkəʊd/",
+      "vi": "mã vạch"
+    },
+    {
+      "en": "queue",
+      "type": "noun",
+      "ipa": "/kjuː/",
+      "vi": "xếp hàng"
+    },
+    {
+      "en": "refund",
+      "type": "noun",
+      "ipa": "/ˈriːfʌnd/",
+      "vi": "hoàn tiền"
+    },
+    {
+      "en": "exchange",
+      "type": "noun",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "vi": "đổi hàng"
+    },
+    {
+      "en": "delivery",
+      "type": "noun",
+      "ipa": "/dɪˈlɪvəri/",
+      "vi": "giao hàng"
+    },
+    {
+      "en": "shipping",
+      "type": "noun",
+      "ipa": "/ˈʃɪpɪŋ/",
+      "vi": "vận chuyển"
+    },
+    {
+      "en": "online shopping",
+      "type": "phrase",
+      "ipa": "/ˈɒnlaɪn ˈʃɒpɪŋ/",
+      "vi": "mua sắm trực tuyến"
+    },
+    {
+      "en": "order",
+      "type": "noun",
+      "ipa": "/ˈɔːdə(r)/",
+      "vi": "đặt hàng"
+    },
+    {
+      "en": "package",
+      "type": "noun",
+      "ipa": "/ˈpækɪdʒ/",
+      "vi": "gói hàng"
+    },
+    {
+      "en": "label",
+      "type": "noun",
+      "ipa": "/ˈleɪbl/",
+      "vi": "nhãn mác"
+    },
+    {
+      "en": "price tag",
+      "type": "phrase",
+      "ipa": "/ˈpraɪs tæɡ/",
+      "vi": "thẻ giá"
+    },
+    {
+      "en": "affordable",
+      "type": "adj",
+      "ipa": "/əˈfɔːdəbl/",
+      "vi": "giá phải chăng"
+    },
+    {
+      "en": "expensive",
+      "type": "adj",
+      "ipa": "/ɪkˈspensɪv/",
+      "vi": "đắt tiền"
+    },
+    {
+      "en": "cheap",
+      "type": "adj",
+      "ipa": "/tʃiːp/",
+      "vi": "rẻ"
+    },
+    {
+      "en": "bargain",
+      "type": "noun",
+      "ipa": "/ˈbɑːɡən/",
+      "vi": "món hời"
+    },
+    {
+      "en": "receipt number",
+      "type": "phrase",
+      "ipa": "/rɪˈsiːt ˈnʌmbə(r)/",
+      "vi": "mã hóa đơn"
+    },
+    {
+      "en": "shopping habit",
+      "type": "phrase",
+      "ipa": "/ˈʃɒpɪŋ ˈhæbɪt/",
+      "vi": "thói quen mua sắm"
+    }
+  ],
+  "word_count": 50
+}

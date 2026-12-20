@@ -1,0 +1,308 @@
+{
+  "id": 17,
+  "title_en": "Environment",
+  "title_vi": "Môi trường",
+  "words": [
+    {
+      "en": "environment",
+      "type": "noun",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "vi": "môi trường"
+    },
+    {
+      "en": "nature",
+      "type": "noun",
+      "ipa": "/ˈneɪtʃə(r)/",
+      "vi": "thiên nhiên"
+    },
+    {
+      "en": "air",
+      "type": "noun",
+      "ipa": "/eə(r)/",
+      "vi": "không khí"
+    },
+    {
+      "en": "water",
+      "type": "noun",
+      "ipa": "/ˈwɔːtə(r)/",
+      "vi": "nước"
+    },
+    {
+      "en": "land",
+      "type": "noun",
+      "ipa": "/lænd/",
+      "vi": "đất đai"
+    },
+    {
+      "en": "forest",
+      "type": "noun",
+      "ipa": "/ˈfɒrɪst/",
+      "vi": "rừng"
+    },
+    {
+      "en": "jungle",
+      "type": "noun",
+      "ipa": "/ˈdʒʌŋɡl/",
+      "vi": "rừng rậm"
+    },
+    {
+      "en": "mountain",
+      "type": "noun",
+      "ipa": "/ˈmaʊntən/",
+      "vi": "núi"
+    },
+    {
+      "en": "river",
+      "type": "noun",
+      "ipa": "/ˈrɪvə(r)/",
+      "vi": "sông"
+    },
+    {
+      "en": "lake",
+      "type": "noun",
+      "ipa": "/leɪk/",
+      "vi": "hồ"
+    },
+    {
+      "en": "ocean",
+      "type": "noun",
+      "ipa": "/ˈəʊʃn/",
+      "vi": "đại dương"
+    },
+    {
+      "en": "sea",
+      "type": "noun",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "en": "desert",
+      "type": "noun",
+      "ipa": "/ˈdezət/",
+      "vi": "sa mạc"
+    },
+    {
+      "en": "climate",
+      "type": "noun",
+      "ipa": "/ˈklaɪmət/",
+      "vi": "khí hậu"
+    },
+    {
+      "en": "weather",
+      "type": "noun",
+      "ipa": "/ˈweðə(r)/",
+      "vi": "thời tiết"
+    },
+    {
+      "en": "pollution",
+      "type": "noun",
+      "ipa": "/pəˈluːʃn/",
+      "vi": "ô nhiễm"
+    },
+    {
+      "en": "air pollution",
+      "type": "phrase",
+      "ipa": "/eə pəˈluːʃn/",
+      "vi": "ô nhiễm không khí"
+    },
+    {
+      "en": "water pollution",
+      "type": "phrase",
+      "ipa": "/ˈwɔːtə pəˈluːʃn/",
+      "vi": "ô nhiễm nước"
+    },
+    {
+      "en": "waste",
+      "type": "noun",
+      "ipa": "/weɪst/",
+      "vi": "rác thải, chất thải"
+    },
+    {
+      "en": "trash",
+      "type": "noun",
+      "ipa": "/træʃ/",
+      "vi": "rác"
+    },
+    {
+      "en": "garbage",
+      "type": "noun",
+      "ipa": "/ˈɡɑːbɪdʒ/",
+      "vi": "rác (Mỹ)"
+    },
+    {
+      "en": "recycle",
+      "type": "noun",
+      "ipa": "/ˌriːˈsaɪkl/",
+      "vi": "tái chế"
+    },
+    {
+      "en": "reuse",
+      "type": "noun",
+      "ipa": "/ˌriːˈjuːz/",
+      "vi": "tái sử dụng"
+    },
+    {
+      "en": "reduce",
+      "type": "noun",
+      "ipa": "/rɪˈdjuːs/",
+      "vi": "giảm thiểu"
+    },
+    {
+      "en": "protect",
+      "type": "noun",
+      "ipa": "/prəˈtekt/",
+      "vi": "bảo vệ"
+    },
+    {
+      "en": "save",
+      "type": "noun",
+      "ipa": "/seɪv/",
+      "vi": "cứu, tiết kiệm"
+    },
+    {
+      "en": "clean",
+      "type": "verb",
+      "ipa": "/kliːn/",
+      "vi": "sạch, làm sạch"
+    },
+    {
+      "en": "dirty",
+      "type": "adj",
+      "ipa": "/ˈdɜːti/",
+      "vi": "bẩn"
+    },
+    {
+      "en": "plastic",
+      "type": "adj",
+      "ipa": "/ˈplæstɪk/",
+      "vi": "nhựa"
+    },
+    {
+      "en": "bottle",
+      "type": "noun",
+      "ipa": "/ˈbɒtl/",
+      "vi": "chai"
+    },
+    {
+      "en": "can (n)",
+      "type": "phrase",
+      "ipa": "/kæn/",
+      "vi": "lon"
+    },
+    {
+      "en": "bag",
+      "type": "noun",
+      "ipa": "/bæɡ/",
+      "vi": "túi"
+    },
+    {
+      "en": "bin",
+      "type": "noun",
+      "ipa": "/bɪn/",
+      "vi": "thùng rác"
+    },
+    {
+      "en": "energy",
+      "type": "noun",
+      "ipa": "/ˈenədʒi/",
+      "vi": "năng lượng"
+    },
+    {
+      "en": "solar energy",
+      "type": "phrase",
+      "ipa": "/ˈsəʊlə(r) ˈenədʒi/",
+      "vi": "năng lượng mặt trời"
+    },
+    {
+      "en": "wind energy",
+      "type": "phrase",
+      "ipa": "/wɪnd ˈenədʒi/",
+      "vi": "năng lượng gió"
+    },
+    {
+      "en": "renewable",
+      "type": "adj",
+      "ipa": "/rɪˈnjuːəbl/",
+      "vi": "có thể tái tạo"
+    },
+    {
+      "en": "global warming",
+      "type": "phrase",
+      "ipa": "/ˌɡləʊbl ˈwɔːmɪŋ/",
+      "vi": "hiện tượng nóng lên toàn cầu"
+    },
+    {
+      "en": "climate change",
+      "type": "phrase",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "vi": "biến đổi khí hậu"
+    },
+    {
+      "en": "environment-friendly",
+      "type": "adv",
+      "ipa": "/ɪnˌvaɪrənmənt ˈfrendli/",
+      "vi": "thân thiện với môi trường"
+    },
+    {
+      "en": "biodiversity",
+      "type": "noun",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "vi": "đa dạng sinh học"
+    },
+    {
+      "en": "habitat",
+      "type": "noun",
+      "ipa": "/ˈhæbɪtæt/",
+      "vi": "môi trường sống"
+    },
+    {
+      "en": "ecosystem",
+      "type": "noun",
+      "ipa": "/ˈiːkəʊsɪstəm/",
+      "vi": "hệ sinh thái"
+    },
+    {
+      "en": "rainforest",
+      "type": "noun",
+      "ipa": "/ˈreɪnˌfɒrɪst/",
+      "vi": "rừng mưa nhiệt đới"
+    },
+    {
+      "en": "endangered",
+      "type": "adj",
+      "ipa": "/ɪnˈdeɪndʒəd/",
+      "vi": "bị đe dọa tuyệt chủng"
+    },
+    {
+      "en": "extinct",
+      "type": "noun",
+      "ipa": "/ɪkˈstɪŋkt/",
+      "vi": "tuyệt chủng"
+    },
+    {
+      "en": "conservation",
+      "type": "noun",
+      "ipa": "/ˌkɒnsəˈveɪʃn/",
+      "vi": "bảo tồn"
+    },
+    {
+      "en": "eco-friendly",
+      "type": "adv",
+      "ipa": "/ˌiːkəʊ ˈfrendli/",
+      "vi": "thân thiện sinh thái"
+    },
+    {
+      "en": "planet",
+      "type": "noun",
+      "ipa": "/ˈplænɪt/",
+      "vi": "hành tinh"
+    },
+    {
+      "en": "Earth",
+      "type": "noun",
+      "ipa": "/ɜːθ/",
+      "vi": "Trái Đất"
+    }
+  ],
+  "word_count": 50
+}

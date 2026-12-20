@@ -1,0 +1,302 @@
+{
+  "id": 10,
+  "title_en": "Transportation",
+  "title_vi": "Giao thông",
+  "words": [
+    {
+      "en": "transportation",
+      "type": "noun",
+      "ipa": "/ˌtrænspɔːˈteɪʃn/",
+      "vi": "giao thông, phương tiện đi lại"
+    },
+    {
+      "en": "traffic",
+      "type": "noun",
+      "ipa": "/ˈtræfɪk/",
+      "vi": "giao thông, lưu lượng xe"
+    },
+    {
+      "en": "road",
+      "type": "noun",
+      "ipa": "/rəʊd/",
+      "vi": "con đường"
+    },
+    {
+      "en": "street",
+      "type": "noun",
+      "ipa": "/striːt/",
+      "vi": "đường phố"
+    },
+    {
+      "en": "highway",
+      "type": "noun",
+      "ipa": "/ˈhaɪweɪ/",
+      "vi": "đường cao tốc"
+    },
+    {
+      "en": "intersection",
+      "type": "noun",
+      "ipa": "/ˌɪntəˈsekʃn/",
+      "vi": "ngã tư"
+    },
+    {
+      "en": "roundabout",
+      "type": "noun",
+      "ipa": "/ˈraʊndəbaʊt/",
+      "vi": "bùng binh"
+    },
+    {
+      "en": "crosswalk",
+      "type": "noun",
+      "ipa": "/ˈkrɒswɔːk/",
+      "vi": "vạch sang đường"
+    },
+    {
+      "en": "sidewalk",
+      "type": "noun",
+      "ipa": "/ˈsaɪdwɔːk/",
+      "vi": "vỉa hè"
+    },
+    {
+      "en": "lane",
+      "type": "noun",
+      "ipa": "/leɪn/",
+      "vi": "làn đường"
+    },
+    {
+      "en": "vehicle",
+      "type": "noun",
+      "ipa": "/ˈviːəkl/",
+      "vi": "phương tiện"
+    },
+    {
+      "en": "car",
+      "type": "noun",
+      "ipa": "/kɑː(r)/",
+      "vi": "ô tô"
+    },
+    {
+      "en": "motorbike",
+      "type": "noun",
+      "ipa": "/ˈməʊtəbaɪk/",
+      "vi": "xe máy"
+    },
+    {
+      "en": "bicycle",
+      "type": "noun",
+      "ipa": "/ˈbaɪsɪkl/",
+      "vi": "xe đạp"
+    },
+    {
+      "en": "scooter",
+      "type": "noun",
+      "ipa": "/ˈskuːtə(r)/",
+      "vi": "xe tay ga"
+    },
+    {
+      "en": "bus",
+      "type": "noun",
+      "ipa": "/bʌs/",
+      "vi": "xe buýt"
+    },
+    {
+      "en": "coach",
+      "type": "noun",
+      "ipa": "/kəʊtʃ/",
+      "vi": "xe khách"
+    },
+    {
+      "en": "train",
+      "type": "noun",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "en": "subway",
+      "type": "noun",
+      "ipa": "/ˈsʌbweɪ/",
+      "vi": "tàu điện ngầm"
+    },
+    {
+      "en": "tram",
+      "type": "noun",
+      "ipa": "/træm/",
+      "vi": "tàu điện (trên phố)"
+    },
+    {
+      "en": "airplane",
+      "type": "noun",
+      "ipa": "/ˈeəpleɪn/",
+      "vi": "máy bay"
+    },
+    {
+      "en": "airport",
+      "type": "noun",
+      "ipa": "/ˈeəpɔːt/",
+      "vi": "sân bay"
+    },
+    {
+      "en": "flight",
+      "type": "noun",
+      "ipa": "/flaɪt/",
+      "vi": "chuyến bay"
+    },
+    {
+      "en": "pilot",
+      "type": "noun",
+      "ipa": "/ˈpaɪlət/",
+      "vi": "phi công"
+    },
+    {
+      "en": "passenger",
+      "type": "noun",
+      "ipa": "/ˈpæsɪndʒə(r)/",
+      "vi": "hành khách"
+    },
+    {
+      "en": "driver",
+      "type": "noun",
+      "ipa": "/ˈdraɪvə(r)/",
+      "vi": "tài xế"
+    },
+    {
+      "en": "rider",
+      "type": "noun",
+      "ipa": "/ˈraɪdə(r)/",
+      "vi": "người lái (xe máy, xe đạp)"
+    },
+    {
+      "en": "helmet",
+      "type": "noun",
+      "ipa": "/ˈhelmɪt/",
+      "vi": "mũ bảo hiểm"
+    },
+    {
+      "en": "seatbelt",
+      "type": "noun",
+      "ipa": "/ˈsiːtbelt/",
+      "vi": "dây an toàn"
+    },
+    {
+      "en": "traffic light",
+      "type": "phrase",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "vi": "đèn giao thông"
+    },
+    {
+      "en": "accident",
+      "type": "noun",
+      "ipa": "/ˈæksɪdənt/",
+      "vi": "tai nạn"
+    },
+    {
+      "en": "congestion",
+      "type": "noun",
+      "ipa": "/kənˈdʒestʃən/",
+      "vi": "tắc nghẽn"
+    },
+    {
+      "en": "jam",
+      "type": "noun",
+      "ipa": "/dʒæm/",
+      "vi": "kẹt xe"
+    },
+    {
+      "en": "petrol",
+      "type": "noun",
+      "ipa": "/ˈpetrəl/",
+      "vi": "xăng"
+    },
+    {
+      "en": "gas station",
+      "type": "phrase",
+      "ipa": "/ˈɡæs ˌsteɪʃn/",
+      "vi": "trạm xăng"
+    },
+    {
+      "en": "fare",
+      "type": "noun",
+      "ipa": "/feə(r)/",
+      "vi": "giá vé"
+    },
+    {
+      "en": "ticket",
+      "type": "noun",
+      "ipa": "/ˈtɪkɪt/",
+      "vi": "vé"
+    },
+    {
+      "en": "license",
+      "type": "noun",
+      "ipa": "/ˈlaɪsns/",
+      "vi": "giấy phép lái xe"
+    },
+    {
+      "en": "parking",
+      "type": "noun",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "vi": "bãi đỗ xe"
+    },
+    {
+      "en": "park",
+      "type": "noun",
+      "ipa": "/pɑːk/",
+      "vi": "đỗ xe"
+    },
+    {
+      "en": "ride",
+      "type": "verb",
+      "ipa": "/raɪd/",
+      "vi": "đi nhờ, chở ai đó"
+    },
+    {
+      "en": "commute",
+      "type": "verb",
+      "ipa": "/kəˈmjuːt/",
+      "vi": "đi lại hằng ngày"
+    },
+    {
+      "en": "travel card",
+      "type": "phrase",
+      "ipa": "/ˈtrævl kɑːd/",
+      "vi": "thẻ đi lại"
+    },
+    {
+      "en": "route",
+      "type": "noun",
+      "ipa": "/ruːt/",
+      "vi": "tuyến đường"
+    },
+    {
+      "en": "delay",
+      "type": "noun",
+      "ipa": "/dɪˈleɪ/",
+      "vi": "sự chậm trễ"
+    },
+    {
+      "en": "departure",
+      "type": "noun",
+      "ipa": "/dɪˈpɑːtʃə(r)/",
+      "vi": "sự khởi hành"
+    },
+    {
+      "en": "arrival",
+      "type": "noun",
+      "ipa": "/əˈraɪvl/",
+      "vi": "sự đến nơi"
+    },
+    {
+      "en": "destination",
+      "type": "noun",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "vi": "điểm đến"
+    },
+    {
+      "en": "navigation",
+      "type": "noun",
+      "ipa": "/ˌnævɪˈɡeɪʃn/",
+      "vi": "định vị, dẫn đường"
+    }
+  ],
+  "word_count": 49
+}

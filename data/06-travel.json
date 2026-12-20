@@ -1,0 +1,308 @@
+{
+  "id": 6,
+  "title_en": "Travel",
+  "title_vi": "Du lịch",
+  "words": [
+    {
+      "en": "travel",
+      "type": "verb",
+      "ipa": "/ˈtrævl/",
+      "vi": "du lịch"
+    },
+    {
+      "en": "trip",
+      "type": "noun",
+      "ipa": "/trɪp/",
+      "vi": "chuyến đi"
+    },
+    {
+      "en": "journey",
+      "type": "noun",
+      "ipa": "/ˈdʒɜːni/",
+      "vi": "hành trình"
+    },
+    {
+      "en": "tour",
+      "type": "noun",
+      "ipa": "/tʊə(r)/",
+      "vi": "chuyến tham quan"
+    },
+    {
+      "en": "vacation",
+      "type": "noun",
+      "ipa": "/veɪˈkeɪʃn/",
+      "vi": "kỳ nghỉ"
+    },
+    {
+      "en": "holiday",
+      "type": "noun",
+      "ipa": "/ˈhɒlədeɪ/",
+      "vi": "ngày nghỉ / kỳ nghỉ"
+    },
+    {
+      "en": "tourist",
+      "type": "noun",
+      "ipa": "/ˈtʊərɪst/",
+      "vi": "khách du lịch"
+    },
+    {
+      "en": "travel agency",
+      "type": "phrase",
+      "ipa": "/ˈtrævl ˌeɪdʒənsi/",
+      "vi": "công ty du lịch"
+    },
+    {
+      "en": "tour guide",
+      "type": "phrase",
+      "ipa": "/ˈtʊə ɡaɪd/",
+      "vi": "hướng dẫn viên du lịch"
+    },
+    {
+      "en": "passport",
+      "type": "noun",
+      "ipa": "/ˈpɑːspɔːt/",
+      "vi": "hộ chiếu"
+    },
+    {
+      "en": "visa",
+      "type": "noun",
+      "ipa": "/ˈviːzə/",
+      "vi": "thị thực"
+    },
+    {
+      "en": "ticket",
+      "type": "noun",
+      "ipa": "/ˈtɪkɪt/",
+      "vi": "vé"
+    },
+    {
+      "en": "flight",
+      "type": "noun",
+      "ipa": "/flaɪt/",
+      "vi": "chuyến bay"
+    },
+    {
+      "en": "airport",
+      "type": "noun",
+      "ipa": "/ˈeəpɔːt/",
+      "vi": "sân bay"
+    },
+    {
+      "en": "airline",
+      "type": "noun",
+      "ipa": "/ˈeəlaɪn/",
+      "vi": "hãng hàng không"
+    },
+    {
+      "en": "airplane",
+      "type": "noun",
+      "ipa": "/ˈeəpleɪn/",
+      "vi": "máy bay"
+    },
+    {
+      "en": "luggage",
+      "type": "noun",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "vi": "hành lý"
+    },
+    {
+      "en": "suitcase",
+      "type": "noun",
+      "ipa": "/ˈsuːtkeɪs/",
+      "vi": "vali"
+    },
+    {
+      "en": "backpack",
+      "type": "noun",
+      "ipa": "/ˈbækpæk/",
+      "vi": "ba lô"
+    },
+    {
+      "en": "hotel",
+      "type": "noun",
+      "ipa": "/həʊˈtel/",
+      "vi": "khách sạn"
+    },
+    {
+      "en": "hostel",
+      "type": "noun",
+      "ipa": "/ˈhɒstl/",
+      "vi": "nhà nghỉ, ký túc xá"
+    },
+    {
+      "en": "resort",
+      "type": "noun",
+      "ipa": "/rɪˈzɔːt/",
+      "vi": "khu nghỉ dưỡng"
+    },
+    {
+      "en": "accommodation",
+      "type": "noun",
+      "ipa": "/əˌkɒməˈdeɪʃn/",
+      "vi": "chỗ ở"
+    },
+    {
+      "en": "booking",
+      "type": "noun",
+      "ipa": "/ˈbʊkɪŋ/",
+      "vi": "đặt chỗ"
+    },
+    {
+      "en": "check-in",
+      "type": "verb",
+      "ipa": "/ˌtʃek ˈɪn/",
+      "vi": "làm thủ tục nhận phòng"
+    },
+    {
+      "en": "check-out",
+      "type": "verb",
+      "ipa": "/ˌtʃek ˈaʊt/",
+      "vi": "trả phòng"
+    },
+    {
+      "en": "map",
+      "type": "noun",
+      "ipa": "/mæp/",
+      "vi": "bản đồ"
+    },
+    {
+      "en": "guidebook",
+      "type": "noun",
+      "ipa": "/ˈɡaɪdbʊk/",
+      "vi": "sách hướng dẫn"
+    },
+    {
+      "en": "itinerary",
+      "type": "noun",
+      "ipa": "/aɪˈtɪnərəri/",
+      "vi": "lịch trình"
+    },
+    {
+      "en": "destination",
+      "type": "noun",
+      "ipa": "/ˌdestɪˈneɪʃn/",
+      "vi": "điểm đến"
+    },
+    {
+      "en": "sightseeing",
+      "type": "noun",
+      "ipa": "/ˈsaɪtsiːɪŋ/",
+      "vi": "tham quan"
+    },
+    {
+      "en": "beach",
+      "type": "noun",
+      "ipa": "/biːtʃ/",
+      "vi": "bãi biển"
+    },
+    {
+      "en": "mountain",
+      "type": "noun",
+      "ipa": "/ˈmaʊntən/",
+      "vi": "núi"
+    },
+    {
+      "en": "island",
+      "type": "noun",
+      "ipa": "/ˈaɪlənd/",
+      "vi": "hòn đảo"
+    },
+    {
+      "en": "sea",
+      "type": "noun",
+      "ipa": "/siː/",
+      "vi": "biển"
+    },
+    {
+      "en": "museum",
+      "type": "noun",
+      "ipa": "/mjuˈziːəm/",
+      "vi": "bảo tàng"
+    },
+    {
+      "en": "temple",
+      "type": "noun",
+      "ipa": "/ˈtempl/",
+      "vi": "đền, chùa"
+    },
+    {
+      "en": "market",
+      "type": "noun",
+      "ipa": "/ˈmɑːkɪt/",
+      "vi": "chợ"
+    },
+    {
+      "en": "souvenir",
+      "type": "noun",
+      "ipa": "/ˌsuːvəˈnɪə(r)/",
+      "vi": "quà lưu niệm"
+    },
+    {
+      "en": "currency",
+      "type": "noun",
+      "ipa": "/ˈkʌrənsi/",
+      "vi": "tiền tệ"
+    },
+    {
+      "en": "exchange",
+      "type": "noun",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "vi": "đổi tiền"
+    },
+    {
+      "en": "transportation",
+      "type": "noun",
+      "ipa": "/ˌtrænspɔːˈteɪʃn/",
+      "vi": "phương tiện di chuyển"
+    },
+    {
+      "en": "taxi",
+      "type": "noun",
+      "ipa": "/ˈtæksi/",
+      "vi": "xe taxi"
+    },
+    {
+      "en": "bus",
+      "type": "noun",
+      "ipa": "/bʌs/",
+      "vi": "xe buýt"
+    },
+    {
+      "en": "train",
+      "type": "noun",
+      "ipa": "/treɪn/",
+      "vi": "tàu hỏa"
+    },
+    {
+      "en": "subway",
+      "type": "noun",
+      "ipa": "/ˈsʌbweɪ/",
+      "vi": "tàu điện ngầm"
+    },
+    {
+      "en": "rent",
+      "type": "noun",
+      "ipa": "/rent/",
+      "vi": "thuê"
+    },
+    {
+      "en": "driver",
+      "type": "noun",
+      "ipa": "/ˈdraɪvə(r)/",
+      "vi": "tài xế"
+    },
+    {
+      "en": "adventure",
+      "type": "noun",
+      "ipa": "/ədˈventʃə(r)/",
+      "vi": "cuộc phiêu lưu"
+    },
+    {
+      "en": "explore",
+      "type": "noun",
+      "ipa": "/ɪkˈsplɔː(r)/",
+      "vi": "khám phá"
+    }
+  ],
+  "word_count": 50
+}

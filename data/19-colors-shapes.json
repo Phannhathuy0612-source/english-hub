@@ -1,0 +1,302 @@
+{
+  "id": 19,
+  "title_en": "Colors & Shapes",
+  "title_vi": "Màu sắc & hình dạng",
+  "words": [
+    {
+      "en": "color",
+      "type": "noun",
+      "ipa": "/ˈkʌlə(r)/",
+      "vi": "màu sắc"
+    },
+    {
+      "en": "red",
+      "type": "noun",
+      "ipa": "/red/",
+      "vi": "màu đỏ"
+    },
+    {
+      "en": "blue",
+      "type": "noun",
+      "ipa": "/bluː/",
+      "vi": "màu xanh dương"
+    },
+    {
+      "en": "green",
+      "type": "noun",
+      "ipa": "/ɡriːn/",
+      "vi": "màu xanh lá cây"
+    },
+    {
+      "en": "yellow",
+      "type": "noun",
+      "ipa": "/ˈjeləʊ/",
+      "vi": "màu vàng"
+    },
+    {
+      "en": "black",
+      "type": "noun",
+      "ipa": "/blæk/",
+      "vi": "màu đen"
+    },
+    {
+      "en": "white",
+      "type": "noun",
+      "ipa": "/waɪt/",
+      "vi": "màu trắng"
+    },
+    {
+      "en": "orange (color)",
+      "type": "phrase",
+      "ipa": "/ˈɒrɪndʒ/",
+      "vi": "màu cam"
+    },
+    {
+      "en": "pink",
+      "type": "noun",
+      "ipa": "/pɪŋk/",
+      "vi": "màu hồng"
+    },
+    {
+      "en": "purple",
+      "type": "noun",
+      "ipa": "/ˈpɜːpl/",
+      "vi": "màu tím"
+    },
+    {
+      "en": "brown",
+      "type": "noun",
+      "ipa": "/braʊn/",
+      "vi": "màu nâu"
+    },
+    {
+      "en": "gray (grey)",
+      "type": "phrase",
+      "ipa": "/ɡreɪ/",
+      "vi": "màu xám"
+    },
+    {
+      "en": "light blue",
+      "type": "phrase",
+      "ipa": "/laɪt bluː/",
+      "vi": "xanh nhạt"
+    },
+    {
+      "en": "dark green",
+      "type": "phrase",
+      "ipa": "/dɑːk ɡriːn/",
+      "vi": "xanh đậm"
+    },
+    {
+      "en": "navy",
+      "type": "adj",
+      "ipa": "/ˈneɪvi/",
+      "vi": "xanh hải quân"
+    },
+    {
+      "en": "beige",
+      "type": "noun",
+      "ipa": "/beɪʒ/",
+      "vi": "màu be"
+    },
+    {
+      "en": "turquoise",
+      "type": "noun",
+      "ipa": "/ˈtɜːkwɔɪz/",
+      "vi": "màu ngọc lam"
+    },
+    {
+      "en": "maroon",
+      "type": "noun",
+      "ipa": "/məˈruːn/",
+      "vi": "màu nâu đỏ"
+    },
+    {
+      "en": "violet",
+      "type": "noun",
+      "ipa": "/ˈvaɪələt/",
+      "vi": "màu tím nhạt"
+    },
+    {
+      "en": "silver (color)",
+      "type": "phrase",
+      "ipa": "/ˈsɪlvə(r)/",
+      "vi": "màu bạc"
+    },
+    {
+      "en": "gold (color)",
+      "type": "phrase",
+      "ipa": "/ɡəʊld/",
+      "vi": "màu vàng ánh kim"
+    },
+    {
+      "en": "bright",
+      "type": "adj",
+      "ipa": "/braɪt/",
+      "vi": "sáng, tươi sáng"
+    },
+    {
+      "en": "dark",
+      "type": "adj",
+      "ipa": "/dɑːk/",
+      "vi": "tối, đậm"
+    },
+    {
+      "en": "pale",
+      "type": "adj",
+      "ipa": "/peɪl/",
+      "vi": "nhạt"
+    },
+    {
+      "en": "colorful",
+      "type": "adj",
+      "ipa": "/ˈkʌləfl/",
+      "vi": "sặc sỡ, nhiều màu"
+    },
+    {
+      "en": "shape",
+      "type": "noun",
+      "ipa": "/ʃeɪp/",
+      "vi": "hình dạng"
+    },
+    {
+      "en": "circle",
+      "type": "noun",
+      "ipa": "/ˈsɜːkl/",
+      "vi": "hình tròn"
+    },
+    {
+      "en": "square",
+      "type": "noun",
+      "ipa": "/skweə(r)/",
+      "vi": "hình vuông"
+    },
+    {
+      "en": "rectangle",
+      "type": "noun",
+      "ipa": "/ˈrektæŋɡl/",
+      "vi": "hình chữ nhật"
+    },
+    {
+      "en": "triangle",
+      "type": "noun",
+      "ipa": "/ˈtraɪæŋɡl/",
+      "vi": "hình tam giác"
+    },
+    {
+      "en": "oval",
+      "type": "noun",
+      "ipa": "/ˈəʊvl/",
+      "vi": "hình bầu dục"
+    },
+    {
+      "en": "diamond",
+      "type": "noun",
+      "ipa": "/ˈdaɪəmənd/",
+      "vi": "hình thoi"
+    },
+    {
+      "en": "star (shape)",
+      "type": "phrase",
+      "ipa": "/stɑː(r)/",
+      "vi": "hình ngôi sao"
+    },
+    {
+      "en": "heart (shape)",
+      "type": "phrase",
+      "ipa": "/hɑːt/",
+      "vi": "hình trái tim"
+    },
+    {
+      "en": "cube",
+      "type": "noun",
+      "ipa": "/kjuːb/",
+      "vi": "khối lập phương"
+    },
+    {
+      "en": "sphere",
+      "type": "noun",
+      "ipa": "/sfɪə(r)/",
+      "vi": "khối cầu"
+    },
+    {
+      "en": "cone",
+      "type": "noun",
+      "ipa": "/kəʊn/",
+      "vi": "khối nón"
+    },
+    {
+      "en": "cylinder",
+      "type": "noun",
+      "ipa": "/ˈsɪlɪndə(r)/",
+      "vi": "hình trụ"
+    },
+    {
+      "en": "flat",
+      "type": "noun",
+      "ipa": "/flæt/",
+      "vi": "phẳng"
+    },
+    {
+      "en": "straight",
+      "type": "noun",
+      "ipa": "/streɪt/",
+      "vi": "thẳng"
+    },
+    {
+      "en": "curved",
+      "type": "adj",
+      "ipa": "/kɜːvd/",
+      "vi": "cong"
+    },
+    {
+      "en": "sharp",
+      "type": "adj",
+      "ipa": "/ʃɑːp/",
+      "vi": "nhọn"
+    },
+    {
+      "en": "round",
+      "type": "adj",
+      "ipa": "/raʊnd/",
+      "vi": "tròn"
+    },
+    {
+      "en": "pointy",
+      "type": "adj",
+      "ipa": "/ˈpɔɪnti/",
+      "vi": "nhọn (có đầu nhọn)"
+    },
+    {
+      "en": "thick",
+      "type": "adj",
+      "ipa": "/θɪk/",
+      "vi": "dày"
+    },
+    {
+      "en": "thin",
+      "type": "adj",
+      "ipa": "/θɪn/",
+      "vi": "mỏng"
+    },
+    {
+      "en": "wide",
+      "type": "adj",
+      "ipa": "/waɪd/",
+      "vi": "rộng"
+    },
+    {
+      "en": "narrow",
+      "type": "adj",
+      "ipa": "/ˈnærəʊ/",
+      "vi": "hẹp"
+    },
+    {
+      "en": "edge",
+      "type": "noun",
+      "ipa": "/edʒ/",
+      "vi": "cạnh"
+    }
+  ],
+  "word_count": 49
+}

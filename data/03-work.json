@@ -1,0 +1,308 @@
+{
+  "id": 3,
+  "title_en": "Work",
+  "title_vi": "Công việc",
+  "words": [
+    {
+      "en": "job",
+      "type": "noun",
+      "ipa": "/dʒɒb/",
+      "vi": "công việc"
+    },
+    {
+      "en": "work",
+      "type": "verb",
+      "ipa": "/wɜːk/",
+      "vi": "làm việc"
+    },
+    {
+      "en": "office",
+      "type": "noun",
+      "ipa": "/ˈɒfɪs/",
+      "vi": "văn phòng"
+    },
+    {
+      "en": "boss",
+      "type": "noun",
+      "ipa": "/bɒs/",
+      "vi": "sếp"
+    },
+    {
+      "en": "employee",
+      "type": "noun",
+      "ipa": "/ɪmˈplɔɪiː/",
+      "vi": "nhân viên"
+    },
+    {
+      "en": "employer",
+      "type": "noun",
+      "ipa": "/ɪmˈplɔɪə(r)/",
+      "vi": "nhà tuyển dụng"
+    },
+    {
+      "en": "colleague",
+      "type": "noun",
+      "ipa": "/ˈkɒliːɡ/",
+      "vi": "đồng nghiệp"
+    },
+    {
+      "en": "meeting",
+      "type": "noun",
+      "ipa": "/ˈmiːtɪŋ/",
+      "vi": "cuộc họp"
+    },
+    {
+      "en": "manager",
+      "type": "noun",
+      "ipa": "/ˈmænɪdʒə(r)/",
+      "vi": "quản lý"
+    },
+    {
+      "en": "report",
+      "type": "verb",
+      "ipa": "/rɪˈpɔːt/",
+      "vi": "báo cáo"
+    },
+    {
+      "en": "task",
+      "type": "noun",
+      "ipa": "/tɑːsk/",
+      "vi": "nhiệm vụ"
+    },
+    {
+      "en": "deadline",
+      "type": "noun",
+      "ipa": "/ˈdedlaɪn/",
+      "vi": "hạn chót"
+    },
+    {
+      "en": "project",
+      "type": "noun",
+      "ipa": "/ˈprɒdʒekt/",
+      "vi": "dự án"
+    },
+    {
+      "en": "salary",
+      "type": "noun",
+      "ipa": "/ˈsæləri/",
+      "vi": "lương"
+    },
+    {
+      "en": "wage",
+      "type": "noun",
+      "ipa": "/weɪdʒ/",
+      "vi": "tiền công"
+    },
+    {
+      "en": "promotion",
+      "type": "noun",
+      "ipa": "/prəˈməʊʃn/",
+      "vi": "sự thăng chức"
+    },
+    {
+      "en": "career",
+      "type": "noun",
+      "ipa": "/kəˈrɪə(r)/",
+      "vi": "sự nghiệp"
+    },
+    {
+      "en": "resume",
+      "type": "noun",
+      "ipa": "/ˈrezjuːmeɪ/",
+      "vi": "sơ yếu lý lịch (CV)"
+    },
+    {
+      "en": "interview",
+      "type": "noun",
+      "ipa": "/ˈɪntəvjuː/",
+      "vi": "phỏng vấn"
+    },
+    {
+      "en": "hire",
+      "type": "noun",
+      "ipa": "/ˈhaɪə(r)/",
+      "vi": "thuê"
+    },
+    {
+      "en": "fire",
+      "type": "noun",
+      "ipa": "/ˈfaɪə(r)/",
+      "vi": "sa thải"
+    },
+    {
+      "en": "quit",
+      "type": "noun",
+      "ipa": "/kwɪt/",
+      "vi": "nghỉ việc"
+    },
+    {
+      "en": "retire",
+      "type": "noun",
+      "ipa": "/rɪˈtaɪə(r)/",
+      "vi": "nghỉ hưu"
+    },
+    {
+      "en": "unemployment",
+      "type": "noun",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+      "vi": "sự thất nghiệp"
+    },
+    {
+      "en": "occupation",
+      "type": "noun",
+      "ipa": "/ˌɒkjəˈpeɪʃn/",
+      "vi": "nghề nghiệp"
+    },
+    {
+      "en": "workload",
+      "type": "noun",
+      "ipa": "/ˈwɜːkləʊd/",
+      "vi": "khối lượng công việc"
+    },
+    {
+      "en": "responsibility",
+      "type": "noun",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "vi": "trách nhiệm"
+    },
+    {
+      "en": "productivity",
+      "type": "noun",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "vi": "năng suất"
+    },
+    {
+      "en": "efficient",
+      "type": "noun",
+      "ipa": "/ɪˈfɪʃnt/",
+      "vi": "hiệu quả"
+    },
+    {
+      "en": "overtime",
+      "type": "verb",
+      "ipa": "/ˈəʊvətaɪm/",
+      "vi": "làm thêm giờ"
+    },
+    {
+      "en": "full-time",
+      "type": "noun",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "vi": "toàn thời gian"
+    },
+    {
+      "en": "part-time",
+      "type": "verb",
+      "ipa": "/ˌpɑːt ˈtaɪm/",
+      "vi": "bán thời gian"
+    },
+    {
+      "en": "workplace",
+      "type": "noun",
+      "ipa": "/ˈwɜːkpleɪs/",
+      "vi": "nơi làm việc"
+    },
+    {
+      "en": "team",
+      "type": "noun",
+      "ipa": "/tiːm/",
+      "vi": "nhóm, đội"
+    },
+    {
+      "en": "cooperation",
+      "type": "noun",
+      "ipa": "/kəʊˌɒpəˈreɪʃn/",
+      "vi": "sự hợp tác"
+    },
+    {
+      "en": "contract",
+      "type": "noun",
+      "ipa": "/ˈkɒntrækt/",
+      "vi": "hợp đồng"
+    },
+    {
+      "en": "freelancer",
+      "type": "noun",
+      "ipa": "/ˈfriːlɑːnsə(r)/",
+      "vi": "người làm tự do"
+    },
+    {
+      "en": "self-employed",
+      "type": "noun",
+      "ipa": "/ˌself ɪmˈplɔɪd/",
+      "vi": "tự kinh doanh"
+    },
+    {
+      "en": "skill",
+      "type": "noun",
+      "ipa": "/skɪl/",
+      "vi": "kỹ năng"
+    },
+    {
+      "en": "experience",
+      "type": "noun",
+      "ipa": "/ɪkˈspɪəriəns/",
+      "vi": "kinh nghiệm"
+    },
+    {
+      "en": "training",
+      "type": "noun",
+      "ipa": "/ˈtreɪnɪŋ/",
+      "vi": "đào tạo"
+    },
+    {
+      "en": "goal",
+      "type": "noun",
+      "ipa": "/ɡəʊl/",
+      "vi": "mục tiêu"
+    },
+    {
+      "en": "motivation",
+      "type": "noun",
+      "ipa": "/ˌməʊtɪˈveɪʃn/",
+      "vi": "động lực"
+    },
+    {
+      "en": "performance",
+      "type": "noun",
+      "ipa": "/pəˈfɔːməns/",
+      "vi": "hiệu suất"
+    },
+    {
+      "en": "deadline-driven",
+      "type": "verb",
+      "ipa": "/ˈdedlaɪn ˌdrɪvn/",
+      "vi": "chạy theo deadline"
+    },
+    {
+      "en": "multitask",
+      "type": "verb",
+      "ipa": "/ˌmʌltiˈtɑːsk/",
+      "vi": "làm nhiều việc một lúc"
+    },
+    {
+      "en": "remote work",
+      "type": "phrase",
+      "ipa": "/rɪˈməʊt wɜːk/",
+      "vi": "làm việc từ xa"
+    },
+    {
+      "en": "workspace",
+      "type": "noun",
+      "ipa": "/ˈwɜːkspeɪs/",
+      "vi": "không gian làm việc"
+    },
+    {
+      "en": "leadership",
+      "type": "noun",
+      "ipa": "/ˈliːdəʃɪp/",
+      "vi": "khả năng lãnh đạo"
+    },
+    {
+      "en": "client",
+      "type": "noun",
+      "ipa": "/ˈklaɪənt/",
+      "vi": "khách hàng (dịch vụ)"
+    }
+  ],
+  "word_count": 50
+}

@@ -1,0 +1,308 @@
+{
+  "id": 12,
+  "title_en": "Feelings & Emotions",
+  "title_vi": "Cảm xúc",
+  "words": [
+    {
+      "en": "happy",
+      "type": "adj",
+      "ipa": "/ˈhæpi/",
+      "vi": "vui vẻ"
+    },
+    {
+      "en": "sad",
+      "type": "adj",
+      "ipa": "/sæd/",
+      "vi": "buồn"
+    },
+    {
+      "en": "angry",
+      "type": "adj",
+      "ipa": "/ˈæŋɡri/",
+      "vi": "tức giận"
+    },
+    {
+      "en": "scared",
+      "type": "adj",
+      "ipa": "/skeəd/",
+      "vi": "sợ hãi"
+    },
+    {
+      "en": "excited",
+      "type": "adj",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "vi": "háo hức"
+    },
+    {
+      "en": "nervous",
+      "type": "adj",
+      "ipa": "/ˈnɜːvəs/",
+      "vi": "lo lắng"
+    },
+    {
+      "en": "worried",
+      "type": "adj",
+      "ipa": "/ˈwʌrid/",
+      "vi": "lo lắng"
+    },
+    {
+      "en": "surprised",
+      "type": "adj",
+      "ipa": "/səˈpraɪzd/",
+      "vi": "ngạc nhiên"
+    },
+    {
+      "en": "tired",
+      "type": "adj",
+      "ipa": "/ˈtaɪəd/",
+      "vi": "mệt mỏi"
+    },
+    {
+      "en": "relaxed",
+      "type": "adj",
+      "ipa": "/rɪˈlækst/",
+      "vi": "thư giãn"
+    },
+    {
+      "en": "stressed",
+      "type": "adj",
+      "ipa": "/strest/",
+      "vi": "căng thẳng"
+    },
+    {
+      "en": "bored",
+      "type": "adj",
+      "ipa": "/bɔːd/",
+      "vi": "chán"
+    },
+    {
+      "en": "confused",
+      "type": "adj",
+      "ipa": "/kənˈfjuːzd/",
+      "vi": "bối rối"
+    },
+    {
+      "en": "embarrassed",
+      "type": "adj",
+      "ipa": "/ɪmˈbærəst/",
+      "vi": "xấu hổ"
+    },
+    {
+      "en": "jealous",
+      "type": "adj",
+      "ipa": "/ˈdʒeləs/",
+      "vi": "ghen tị"
+    },
+    {
+      "en": "proud",
+      "type": "noun",
+      "ipa": "/praʊd/",
+      "vi": "tự hào"
+    },
+    {
+      "en": "grateful",
+      "type": "adj",
+      "ipa": "/ˈɡreɪtfl/",
+      "vi": "biết ơn"
+    },
+    {
+      "en": "hopeful",
+      "type": "adj",
+      "ipa": "/ˈhəʊpfl/",
+      "vi": "hy vọng"
+    },
+    {
+      "en": "lonely",
+      "type": "adv",
+      "ipa": "/ˈləʊnli/",
+      "vi": "cô đơn"
+    },
+    {
+      "en": "disappointed",
+      "type": "adj",
+      "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+      "vi": "thất vọng"
+    },
+    {
+      "en": "anxious",
+      "type": "adj",
+      "ipa": "/ˈæŋkʃəs/",
+      "vi": "lo âu"
+    },
+    {
+      "en": "shy",
+      "type": "noun",
+      "ipa": "/ʃaɪ/",
+      "vi": "nhút nhát"
+    },
+    {
+      "en": "guilty",
+      "type": "verb",
+      "ipa": "/ˈɡɪlti/",
+      "vi": "cảm thấy tội lỗi"
+    },
+    {
+      "en": "satisfied",
+      "type": "adj",
+      "ipa": "/ˈsætɪsfaɪd/",
+      "vi": "hài lòng"
+    },
+    {
+      "en": "frustrated",
+      "type": "adj",
+      "ipa": "/frʌˈstreɪtɪd/",
+      "vi": "thất vọng, chán nản"
+    },
+    {
+      "en": "upset",
+      "type": "adj",
+      "ipa": "/ʌpˈset/",
+      "vi": "buồn, bực bội"
+    },
+    {
+      "en": "amazed",
+      "type": "adj",
+      "ipa": "/əˈmeɪzd/",
+      "vi": "ngạc nhiên, kinh ngạc"
+    },
+    {
+      "en": "shocked",
+      "type": "adj",
+      "ipa": "/ʃɒkt/",
+      "vi": "sốc"
+    },
+    {
+      "en": "calm",
+      "type": "noun",
+      "ipa": "/kɑːm/",
+      "vi": "bình tĩnh"
+    },
+    {
+      "en": "energetic",
+      "type": "adj",
+      "ipa": "/ˌenəˈdʒetɪk/",
+      "vi": "tràn đầy năng lượng"
+    },
+    {
+      "en": "miserable",
+      "type": "adj",
+      "ipa": "/ˈmɪzrəbl/",
+      "vi": "khổ sở, buồn bã"
+    },
+    {
+      "en": "enthusiastic",
+      "type": "adj",
+      "ipa": "/ɪnˌθjuːziˈæstɪk/",
+      "vi": "nhiệt tình, hào hứng"
+    },
+    {
+      "en": "ashamed",
+      "type": "adj",
+      "ipa": "/əˈʃeɪmd/",
+      "vi": "xấu hổ, hối hận"
+    },
+    {
+      "en": "content",
+      "type": "adj",
+      "ipa": "/kənˈtent/",
+      "vi": "mãn nguyện"
+    },
+    {
+      "en": "inspired",
+      "type": "adj",
+      "ipa": "/ɪnˈspaɪəd/",
+      "vi": "cảm thấy được truyền cảm hứng"
+    },
+    {
+      "en": "annoyed",
+      "type": "adj",
+      "ipa": "/əˈnɔɪd/",
+      "vi": "bực mình"
+    },
+    {
+      "en": "doubtful",
+      "type": "adj",
+      "ipa": "/ˈdaʊtfl/",
+      "vi": "nghi ngờ"
+    },
+    {
+      "en": "fearful",
+      "type": "adj",
+      "ipa": "/ˈfɪəfl/",
+      "vi": "sợ sệt"
+    },
+    {
+      "en": "hopeless",
+      "type": "adj",
+      "ipa": "/ˈhəʊpləs/",
+      "vi": "tuyệt vọng"
+    },
+    {
+      "en": "overwhelmed",
+      "type": "adj",
+      "ipa": "/ˌəʊvəˈwelmd/",
+      "vi": "quá tải, choáng ngợp"
+    },
+    {
+      "en": "emotional",
+      "type": "adj",
+      "ipa": "/ɪˈməʊʃənl/",
+      "vi": "dễ xúc động"
+    },
+    {
+      "en": "thankful",
+      "type": "adj",
+      "ipa": "/ˈθæŋkfl/",
+      "vi": "biết ơn"
+    },
+    {
+      "en": "motivated",
+      "type": "adj",
+      "ipa": "/ˈməʊtɪveɪtɪd/",
+      "vi": "có động lực"
+    },
+    {
+      "en": "insecure",
+      "type": "noun",
+      "ipa": "/ˌɪnsɪˈkjʊə(r)/",
+      "vi": "thiếu tự tin"
+    },
+    {
+      "en": "delighted",
+      "type": "adj",
+      "ipa": "/dɪˈlaɪtɪd/",
+      "vi": "vui mừng"
+    },
+    {
+      "en": "joyful",
+      "type": "adj",
+      "ipa": "/ˈdʒɔɪfl/",
+      "vi": "hân hoan, vui sướng"
+    },
+    {
+      "en": "heartbroken",
+      "type": "noun",
+      "ipa": "/ˈhɑːtbrəʊkən/",
+      "vi": "đau khổ vì tình cảm"
+    },
+    {
+      "en": "nervous wreck",
+      "type": "phrase",
+      "ipa": "/ˈnɜːvəs rek/",
+      "vi": "căng thẳng tột độ"
+    },
+    {
+      "en": "homesick",
+      "type": "noun",
+      "ipa": "/ˈhəʊmsɪk/",
+      "vi": "nhớ nhà"
+    },
+    {
+      "en": "compassionate",
+      "type": "adj",
+      "ipa": "/kəmˈpæʃənət/",
+      "vi": "giàu lòng trắc ẩn"
+    }
+  ],
+  "word_count": 50
+}

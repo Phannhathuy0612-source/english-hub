@@ -1,0 +1,302 @@
+{
+  "id": 13,
+  "title_en": "Daily Activities",
+  "title_vi": "Hoạt động hàng ngày",
+  "words": [
+    {
+      "en": "wake up",
+      "type": "phrase",
+      "ipa": "/weɪk ʌp/",
+      "vi": "thức dậy"
+    },
+    {
+      "en": "get up",
+      "type": "phrase",
+      "ipa": "/ɡet ʌp/",
+      "vi": "ra khỏi giường"
+    },
+    {
+      "en": "make the bed",
+      "type": "phrase",
+      "ipa": "/meɪk ðə bed/",
+      "vi": "dọn giường"
+    },
+    {
+      "en": "brush teeth",
+      "type": "phrase",
+      "ipa": "/brʌʃ tiːθ/",
+      "vi": "đánh răng"
+    },
+    {
+      "en": "wash face",
+      "type": "phrase",
+      "ipa": "/wɒʃ feɪs/",
+      "vi": "rửa mặt"
+    },
+    {
+      "en": "take a shower",
+      "type": "phrase",
+      "ipa": "/teɪk ə ˈʃaʊə(r)/",
+      "vi": "tắm vòi sen"
+    },
+    {
+      "en": "get dressed",
+      "type": "phrase",
+      "ipa": "/ɡet drest/",
+      "vi": "mặc quần áo"
+    },
+    {
+      "en": "have breakfast",
+      "type": "phrase",
+      "ipa": "/hæv ˈbrekfəst/",
+      "vi": "ăn sáng"
+    },
+    {
+      "en": "go to school",
+      "type": "phrase",
+      "ipa": "/ɡəʊ tuː skuːl/",
+      "vi": "đi học"
+    },
+    {
+      "en": "go to work",
+      "type": "phrase",
+      "ipa": "/ɡəʊ tuː wɜːk/",
+      "vi": "đi làm"
+    },
+    {
+      "en": "work",
+      "type": "verb",
+      "ipa": "/wɜːk/",
+      "vi": "làm việc"
+    },
+    {
+      "en": "study",
+      "type": "verb",
+      "ipa": "/ˈstʌdi/",
+      "vi": "học"
+    },
+    {
+      "en": "attend class",
+      "type": "phrase",
+      "ipa": "/əˈtend klɑːs/",
+      "vi": "tham gia lớp học"
+    },
+    {
+      "en": "have lunch",
+      "type": "phrase",
+      "ipa": "/hæv lʌntʃ/",
+      "vi": "ăn trưa"
+    },
+    {
+      "en": "take a nap",
+      "type": "phrase",
+      "ipa": "/teɪk ə næp/",
+      "vi": "chợp mắt, ngủ trưa"
+    },
+    {
+      "en": "do homework",
+      "type": "phrase",
+      "ipa": "/duː ˈhəʊmwɜːk/",
+      "vi": "làm bài tập về nhà"
+    },
+    {
+      "en": "check email",
+      "type": "phrase",
+      "ipa": "/tʃek ˈiːmeɪl/",
+      "vi": "kiểm tra email"
+    },
+    {
+      "en": "make a call",
+      "type": "phrase",
+      "ipa": "/meɪk ə kɔːl/",
+      "vi": "gọi điện"
+    },
+    {
+      "en": "cook dinner",
+      "type": "phrase",
+      "ipa": "/kʊk ˈdɪnə(r)/",
+      "vi": "nấu bữa tối"
+    },
+    {
+      "en": "wash dishes",
+      "type": "phrase",
+      "ipa": "/wɒʃ ˈdɪʃɪz/",
+      "vi": "rửa chén bát"
+    },
+    {
+      "en": "do laundry",
+      "type": "phrase",
+      "ipa": "/duː ˈlɔːndri/",
+      "vi": "giặt đồ"
+    },
+    {
+      "en": "hang clothes",
+      "type": "phrase",
+      "ipa": "/hæŋ kləʊðz/",
+      "vi": "phơi đồ"
+    },
+    {
+      "en": "fold clothes",
+      "type": "phrase",
+      "ipa": "/fəʊld kləʊðz/",
+      "vi": "gấp đồ"
+    },
+    {
+      "en": "sweep the floor",
+      "type": "phrase",
+      "ipa": "/swiːp ðə flɔː/",
+      "vi": "quét nhà"
+    },
+    {
+      "en": "mop the floor",
+      "type": "phrase",
+      "ipa": "/mɒp ðə flɔː/",
+      "vi": "lau nhà"
+    },
+    {
+      "en": "water plants",
+      "type": "phrase",
+      "ipa": "/ˈwɔːtə(r) plɑːnts/",
+      "vi": "tưới cây"
+    },
+    {
+      "en": "feed the pet",
+      "type": "phrase",
+      "ipa": "/fiːd ðə pet/",
+      "vi": "cho thú cưng ăn"
+    },
+    {
+      "en": "take a walk",
+      "type": "phrase",
+      "ipa": "/teɪk ə wɔːk/",
+      "vi": "đi dạo"
+    },
+    {
+      "en": "go shopping",
+      "type": "phrase",
+      "ipa": "/ɡəʊ ˈʃɒpɪŋ/",
+      "vi": "đi mua sắm"
+    },
+    {
+      "en": "watch TV",
+      "type": "phrase",
+      "ipa": "/wɒtʃ ˌtiːˈviː/",
+      "vi": "xem TV"
+    },
+    {
+      "en": "surf the web",
+      "type": "phrase",
+      "ipa": "/sɜːf ðə web/",
+      "vi": "lướt web"
+    },
+    {
+      "en": "listen to music",
+      "type": "phrase",
+      "ipa": "/ˈlɪsn tuː ˈmjuːzɪk/",
+      "vi": "nghe nhạc"
+    },
+    {
+      "en": "read a book",
+      "type": "phrase",
+      "ipa": "/riːd ə bʊk/",
+      "vi": "đọc sách"
+    },
+    {
+      "en": "play games",
+      "type": "phrase",
+      "ipa": "/pleɪ ɡeɪmz/",
+      "vi": "chơi game"
+    },
+    {
+      "en": "relax",
+      "type": "noun",
+      "ipa": "/rɪˈlæks/",
+      "vi": "thư giãn"
+    },
+    {
+      "en": "take a bath",
+      "type": "phrase",
+      "ipa": "/teɪk ə bɑːθ/",
+      "vi": "tắm bồn"
+    },
+    {
+      "en": "brush hair",
+      "type": "phrase",
+      "ipa": "/brʌʃ heə(r)/",
+      "vi": "chải tóc"
+    },
+    {
+      "en": "pack a bag",
+      "type": "phrase",
+      "ipa": "/pæk ə bæɡ/",
+      "vi": "chuẩn bị cặp, ba lô"
+    },
+    {
+      "en": "set the alarm",
+      "type": "phrase",
+      "ipa": "/set ði əˈlɑːm/",
+      "vi": "đặt báo thức"
+    },
+    {
+      "en": "turn off the light",
+      "type": "phrase",
+      "ipa": "/tɜːn ɒf ðə laɪt/",
+      "vi": "tắt đèn"
+    },
+    {
+      "en": "go to bed",
+      "type": "phrase",
+      "ipa": "/ɡəʊ tuː bed/",
+      "vi": "đi ngủ"
+    },
+    {
+      "en": "fall asleep",
+      "type": "phrase",
+      "ipa": "/fɔːl əˈsliːp/",
+      "vi": "chìm vào giấc ngủ"
+    },
+    {
+      "en": "wake up late",
+      "type": "phrase",
+      "ipa": "/weɪk ʌp leɪt/",
+      "vi": "ngủ dậy trễ"
+    },
+    {
+      "en": "eat out",
+      "type": "phrase",
+      "ipa": "/iːt aʊt/",
+      "vi": "ăn ngoài"
+    },
+    {
+      "en": "clean the house",
+      "type": "phrase",
+      "ipa": "/kliːn ðə haʊs/",
+      "vi": "dọn nhà"
+    },
+    {
+      "en": "check the time",
+      "type": "phrase",
+      "ipa": "/tʃek ðə taɪm/",
+      "vi": "xem giờ"
+    },
+    {
+      "en": "charge the phone",
+      "type": "phrase",
+      "ipa": "/tʃɑːdʒ ðə fəʊn/",
+      "vi": "sạc điện thoại"
+    },
+    {
+      "en": "plan the day",
+      "type": "phrase",
+      "ipa": "/plæn ðə deɪ/",
+      "vi": "lên kế hoạch trong ngày"
+    },
+    {
+      "en": "go for a run",
+      "type": "phrase",
+      "ipa": "/ɡəʊ fə(r) ə rʌn/",
+      "vi": "đi chạy bộ"
+    }
+  ],
+  "word_count": 49
+}
